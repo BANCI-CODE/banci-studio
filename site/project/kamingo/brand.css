@@ -42,3 +42,7 @@
 @media(max-width:800px){.kb-story-heading,.kb-extension-group{grid-template-columns:1fr}.kb-story-heading{margin-bottom:40px}.kb-story-heading p{max-width:44em}.kb-mind-steps{grid-template-columns:1fr}.kb-mind-steps article,.kb-mind-steps article+article{border-right:0;border-bottom:1px solid #aab7ac;padding:25px 0}.kb-mind-steps h3{margin:18px 0 8px}.kb-value-row{grid-template-columns:95px 1fr;gap:10px 16px}.kb-value-row p{grid-column:2}.kb-extension-copy{position:static}.kb-extension-copy h3{margin:16px 0 8px}.kb-extension-media{gap:14px}}
 @media(max-width:600px){.kb-story{padding:64px 5vw}.kb-story-heading h2{font-size:clamp(34px,9vw,46px)}.kb-story-heading p{font-size:16px}.kb-value-row{grid-template-columns:1fr;gap:8px}.kb-value-row p{grid-column:1}.kb-extension-media{grid-template-columns:1fr}.kb-extension-media .kb-story-figure:first-child:nth-last-child(3){grid-column:auto}.kb-extension-group{padding:34px 0}.kb-manual-archive summary{font-size:15px}}
 @media(prefers-reduced-motion:reduce){.kb-manual-archive summary{scroll-behavior:auto}}
+
+/* KAMINGO header opacity fix. */
+body.kb-page .site-header{background:#f4f4ef!important;backdrop-filter:none!important;-webkit-backdrop-filter:none!important}
+body.kb-page .site-header.nav-system-shell[data-tone="dark"],body.kb-page .site-header.nav-system-shell.aku-nav:not(.on-light){background:#111!important}
