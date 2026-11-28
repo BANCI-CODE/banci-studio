@@ -49,7 +49,7 @@
 .mv-motion-categories{display:flex;flex-wrap:wrap;gap:8px;padding-bottom:18px;margin-bottom:18px;border-bottom:1px solid #d1d3d6}.mv-motion-categories button{font:inherit;font-size:14px;padding:10px 12px;min-height:44px;border:0;background:transparent;color:#666;cursor:pointer;border-radius:8px}.mv-motion-categories button[aria-pressed=true]{background:#fff;color:#111;box-shadow:0 1px 4px #0000000d}.mv-motion-categories small{margin-left:5px;color:#888}.mv-motion-tabs button[hidden]{display:none}.mv-motion-video{display:none;width:240px;height:240px;border-radius:0;background:#000;object-fit:contain}.mv-device.is-video .mv-motion-video{display:block}.mv-device.is-video canvas,.mv-device.is-video .mv-motion-poster{display:none}
 
 /* MOVA screen clipping: the housing covers all four inset corners. */
-.mv-device .mv-screen{position:relative;width:var(--mv-screen-size);height:var(--mv-screen-size);overflow:hidden;border-radius:34.166667%;isolation:isolate;background:#000;clip-path:inset(0 round 34.166667%)}
+.mv-device .mv-screen{position:relative;width:var(--mv-screen-size);height:var(--mv-screen-size);overflow:hidden;border-radius:30%;isolation:isolate;background:#000;clip-path:inset(0 round 30%)}
 .mv-device .mv-screen>video,.mv-device .mv-screen>canvas,.mv-device .mv-screen>img{border-radius:0!important}
 
 /* Keep the screen, its mask, and the housing in the same square proportions. */
