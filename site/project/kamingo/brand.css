@@ -1,1 +1,44 @@
 .kb-page{background:#111;color:#f5f5ef}.kb-hero{padding:140px 5vw 56px}.kb-hero h1{font-size:clamp(50px,8.8vw,132px);line-height:.98;letter-spacing:-.065em;margin:34px 0}.kb-hero em{color:#b2ed32;font-style:normal}.kb-lead{display:flex;justify-content:space-between;align-items:end;gap:30px;margin:40px 0}.kb-lead p{font-size:20px;line-height:1.8}.kb-lead>span{font-size:11px;line-height:1.8;color:#999}.kb-page figure{margin:0;min-width:0}.kb-page figure a{display:block}.kb-page figure img{display:block;width:100%;height:auto}.kb-page figcaption{font-size:12px;color:#92938b;margin:14px 0 0;line-height:1.5}.kb-nav{display:flex;gap:36px;flex-wrap:wrap;padding:24px 5vw 44px}.kb-nav a{font-size:13px;padding:12px 0;border-bottom:1px solid #555}.kb-section{padding:90px 5vw;scroll-margin-top:75px}.kb-heading{max-width:800px;margin:0 0 48px}.kb-heading h2,.kb-end h2{font-size:clamp(32px,4.7vw,66px);line-height:1.17;letter-spacing:-.04em;margin:22px 0}.kb-heading p{font-size:17px;line-height:1.9;color:#a4a59f;max-width:720px}.kb-light{background:#f4f4ef;color:#20221d}.kb-light .kb-heading p{color:#65665d}.kb-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:36px;margin:40px 0 60px}.kb-grid.three{grid-template-columns:repeat(3,minmax(0,1fr))}.kb-grid.stack{grid-template-columns:1fr}.kb-grid.boards{grid-template-columns:1.4fr 1fr;align-items:start}.kb-section>figure{margin:40px 0 60px}.kb-section>.kb-heading:not(:first-child){margin-top:100px}.kb-end{padding:80px 5vw;text-align:center}.kb-end a{display:inline-block;margin-top:28px;padding:14px;border-bottom:1px solid #666}.kb-page a:focus-visible{outline:2px solid #a3d52e;outline-offset:4px}.kb-hero figure{max-height:none}.kb-page .air-image-dialog{color:#222}@media(max-width:600px){.kb-hero{padding:115px 5vw 32px}.kb-hero h1{font-size:12vw}.kb-lead{display:block;margin:28px 0}.kb-lead p{font-size:17px}.kb-lead>span{display:block;margin-top:20px}.kb-nav{gap:20px;padding-bottom:28px}.kb-section{padding:54px 5vw}.kb-heading h2,.kb-end h2{font-size:clamp(27px,7.4vw,36px)}.kb-grid,.kb-grid.boards{grid-template-columns:1fr;gap:26px;margin:30px 0 42px}.kb-grid.three{gap:12px}.kb-heading p{font-size:16px}.kb-section>.kb-heading:not(:first-child){margin-top:64px}}
+
+/* KAMINGO story: product logic before visual proof. */
+.kb-story{padding:clamp(72px,9vw,136px) 5vw;scroll-margin-top:80px}
+.kb-story-mind{background:#e7ebe8;color:#181d1a}
+.kb-story-value{background:#16211c;color:#f3f5ef}
+.kb-story-heading{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(260px,.8fr);gap:24px 6vw;max-width:1440px;margin:0 auto 64px}
+.kb-story-heading>.eyebrow{grid-column:1/-1;font-size:11px;letter-spacing:.14em;text-transform:uppercase}
+.kb-story-heading h2{font-size:clamp(36px,5.2vw,78px);line-height:1.14;letter-spacing:-.045em;margin:0;font-weight:600}
+.kb-story-heading p{align-self:end;max-width:32em;font-size:clamp(16px,1.5vw,20px);line-height:1.85;margin:0;color:inherit;opacity:.8}
+.kb-mind-steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));max-width:1440px;margin:auto;border-top:1px solid #68766d}
+.kb-mind-steps article{padding:32px 30px 20px 0;border-right:1px solid #aab7ac}
+.kb-mind-steps article+article{padding-left:30px}
+.kb-mind-steps article:last-child{border-right:0}
+.kb-mind-steps article>span,.kb-value-index,.kb-extension-copy>span{font-size:11px;letter-spacing:.12em;text-transform:uppercase}
+.kb-mind-steps h3{font-size:clamp(24px,2.4vw,36px);line-height:1.3;letter-spacing:-.025em;margin:42px 0 16px}
+.kb-mind-steps p,.kb-value-row p,.kb-extension-copy p{font-size:15px;line-height:1.8;margin:0;max-width:28em}
+.kb-value-model{max-width:1440px;margin:auto;border-top:1px solid #8ba093}
+.kb-value-row{display:grid;grid-template-columns:150px minmax(220px,.9fr) minmax(260px,1.1fr);align-items:baseline;gap:24px;padding:28px 0;border-bottom:1px solid #4b6455}
+.kb-value-row h3{font-size:clamp(23px,2.5vw,38px);line-height:1.25;letter-spacing:-.025em;margin:0}
+.kb-value-row p{color:#d3ded4}
+.kb-source{max-width:1440px;margin:25px auto 0;font-size:12px;line-height:1.7;color:#b5c7b9}
+.kb-source a{color:inherit;text-underline-offset:4px}
+.kb-manual .kb-heading,.kb-extensions .kb-heading{max-width:880px}
+.kb-manual-archive{border-top:1px solid #b6c2b7;margin-top:64px}
+.kb-manual-archive summary{list-style:none;display:flex;justify-content:space-between;gap:16px;padding:24px 0;cursor:pointer;font-size:17px;font-weight:600}
+.kb-manual-archive summary::-webkit-details-marker{display:none}
+.kb-manual-archive summary span{font-size:13px;font-weight:400}
+.kb-manual-archive .kb-grid{margin:16px 0 0}
+.kb-extensions{background:#edf0ec;color:#1b231d}
+.kb-extensions .kb-heading p{color:#56625a}
+.kb-extension-group{display:grid;grid-template-columns:minmax(180px,.28fr) minmax(0,.72fr);gap:4vw;padding:46px 0;border-top:1px solid #a8b4a9}
+.kb-extension-copy{position:sticky;top:94px;align-self:start}
+.kb-extension-copy h3{font-size:clamp(25px,2.6vw,39px);line-height:1.2;letter-spacing:-.03em;margin:30px 0 16px}
+.kb-extension-copy p{color:#56625a}
+.kb-extension-media{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px;align-items:start}
+.kb-extension-media .kb-story-figure:first-child:nth-last-child(3){grid-column:1/-1}
+.kb-story-figure{margin:0}
+.kb-story-figure img{background:#dce2dc}
+.kb-story-figure figcaption{color:#59665c}
+.kb-nav{row-gap:12px}
+@media(max-width:800px){.kb-story-heading,.kb-extension-group{grid-template-columns:1fr}.kb-story-heading{margin-bottom:40px}.kb-story-heading p{max-width:44em}.kb-mind-steps{grid-template-columns:1fr}.kb-mind-steps article,.kb-mind-steps article+article{border-right:0;border-bottom:1px solid #aab7ac;padding:25px 0}.kb-mind-steps h3{margin:18px 0 8px}.kb-value-row{grid-template-columns:95px 1fr;gap:10px 16px}.kb-value-row p{grid-column:2}.kb-extension-copy{position:static}.kb-extension-copy h3{margin:16px 0 8px}.kb-extension-media{gap:14px}}
+@media(max-width:600px){.kb-story{padding:64px 5vw}.kb-story-heading h2{font-size:clamp(34px,9vw,46px)}.kb-story-heading p{font-size:16px}.kb-value-row{grid-template-columns:1fr;gap:8px}.kb-value-row p{grid-column:1}.kb-extension-media{grid-template-columns:1fr}.kb-extension-media .kb-story-figure:first-child:nth-last-child(3){grid-column:auto}.kb-extension-group{padding:34px 0}.kb-manual-archive summary{font-size:15px}}
+@media(prefers-reduced-motion:reduce){.kb-manual-archive summary{scroll-behavior:auto}}
