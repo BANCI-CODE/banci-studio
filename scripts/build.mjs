@@ -20,6 +20,7 @@ async function injectMotion(dir) {
     if (!entry.isFile() || !entry.name.endsWith(".html")) continue;
     // Standalone TRON case study owns its typography and navigation.
     if (file.replaceAll("\\", "/").endsWith("/project/tron-app/index.html")) continue;
+    if (file.replaceAll("\\", "/").includes("/project/whale-experience/")) continue;
     let html = await readFile(file, "utf8");
     if (!html.includes('/nav-system.css')) html = html.replace('</head>', '<link rel="stylesheet" href="/nav-system.css"></head>');
   if (!html.includes('/language-system.css')) html = html.replace('</head>', '<link rel="stylesheet" href="/language-system.css"></head>');

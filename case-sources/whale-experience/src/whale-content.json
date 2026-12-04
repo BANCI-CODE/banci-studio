@@ -1,0 +1,137 @@
+{
+  "chapters": [
+    {"id":"overview","label":"首页","en":"Overview"},
+    {"id":"understanding","label":"产品理解","en":"Products"},
+    {"id":"scenarios","label":"家庭场景","en":"Scenarios"},
+    {"id":"walkthrough","label":"体验走查","en":"Walkthrough"},
+    {"id":"findings","label":"研究发现","en":"Findings"},
+    {"id":"opportunities","label":"设计机会","en":"Opportunities"},
+    {"id":"product-prd","label":"产品PRD","en":"PRD"},
+    {"id":"concept","label":"概念探索","en":"Concept"},
+    {"id":"ecosystem","label":"生态视角","en":"Ecosystem"},
+    {"id":"closing","label":"总结","en":"Closing"}
+  ],
+  "products": [
+    {"name":"Whale Frame","line":"Preserve & Share Memories","summary":"从研究视角看，数字相框让家庭照片从手机相册回到日常空间。重点关注导入、整理与沉浸欣赏之间的转换。","image":"frame-display.jpg","alt":"黑色数字相框横向摆放，屏幕正在展示家庭照片"},
+    {"name":"Whale Framely Calendar","line":"Organize & Coordinate Family Life","summary":"从研究视角看，家庭日历承担多人共享安排与日常协作。重点关注一眼读懂今日、明确归属与完成下一步。","image":"calendar-dashboard.jpg","alt":"白色家庭日历设备的 Dashboard 界面实拍"}
+  ],
+  "scenarios": [
+    {"number":"01","title":"分享与欣赏照片","context":"家人在手机中选出一组新照片，添加到相框；另一位家人在客厅经过时直接观看。","question":"上传与管理的操作是否会打断观看体验？"},
+    {"number":"02","title":"快速查看今日安排","context":"早晨出门前，家庭成员站在日历设备前，需要几秒内确认今天谁有安排、下一件事是什么。","question":"当前层级能否让不同成员迅速找到与自己有关的信息？"},
+    {"number":"03","title":"分配任务与奖励","context":"家长给孩子分配一项家务，孩子随后查看任务并确认完成，家长再核对奖励状态。","question":"任务归属、完成反馈与奖励关系是否足够清楚？"}
+  ],
+  "crossDevice": [
+    {"title":"照片任务：App 选择与相框播放","app":"frame-import.jpg","appAlt":"相框 App 的照片选择界面","device":"frame-display.jpg","deviceAlt":"相框设备上的照片播放画面","visible":"照片分别记录了手机端选择界面与设备端播放画面。","toValidate":"实际导入是否成功、需要多久、失败时如何提示，以及用户能否在设备端找到刚加入的照片。"},
+    {"title":"手机与家庭日历中的照片","app":"calendar-app.jpg","appAlt":"家庭日历 App 中的照片图库界面","device":"calendar-photos.jpg","deviceAlt":"家庭日历设备上的照片网格界面","visible":"两端照片都展示了照片浏览入口与缩略图。","toValidate":"同一张照片在两端如何选择、呈现与更新；现有静态照片无法证明同步关系。"}
+  ],
+  "sessionPlan": [
+    {"task":"照片任务","action":"用 App 选择并提交一张照片，再在设备上找到它。","record":"操作路径、状态反馈、完成时间、失败恢复。"},
+    {"task":"今日安排","action":"不预先学习界面，站在日历前找出下一项安排和负责人。","record":"第一眼注意点、查找时间、成员判断。"},
+    {"task":"家庭协作","action":"为另一位成员安排任务，完成后核对任务与奖励状态。","record":"归属理解、跨成员操作、完成反馈。"}
+  ],
+  "walkthrough": {
+    "frame": [
+      {"title":"Display / 照片播放","image":"frame-display.jpg","note":"屏幕以照片为主体，底部可见轻量控制与时间信息。"},
+      {"title":"Photo Library / 图库","image":"frame-library.jpg","note":"设备界面以网格展示多张照片，左侧保留功能导航。"},
+      {"title":"Import / 手机导入","image":"frame-import.jpg","note":"手机端可见照片选择区、相机入口和下一步操作。"},
+      {"title":"Quick Controls / 快捷控制","image":"frame-controls.jpg","note":"照片画面上叠加了快捷控制面板，关闭后可回到照片观看。"},
+      {"title":"Settings / 设置","image":"frame-settings.jpg","note":"设备设置采用左侧分类与右侧选项的双栏结构。"},
+      {"title":"History / 发送历史","image":"frame-album-app.jpg","note":"手机端历史页显示一条发送成功的照片记录、缩略图与操作图标。"}
+    ],
+    "calendar": [
+      {"title":"Dashboard / 首页","image":"calendar-dashboard.jpg","note":"首页同时呈现日期、日历摘要、任务与照片等模块。"},
+      {"title":"Calendar / 日历","image":"calendar-calendar.jpg","note":"周视图在时间网格中展示多成员事件，顶部有成员筛选入口。"},
+      {"title":"Members / 成员视角","image":"calendar-members.jpg","note":"任务按成员分栏，成员头像与名称位于各栏顶部；独立成员管理页未被这张照片记录。"},
+      {"title":"Tasks / 任务","image":"calendar-indoor-light.jpg","note":"任务页面按成员分栏，可见头像、任务卡片、星星数与待勾选的圆形控件。"},
+      {"title":"Rewards / 奖励","image":"calendar-rewards.jpg","note":"奖励页按成员显示礼物卡片、星星数量与兑换进度。"},
+      {"title":"Lists / 清单","image":"calendar-lists.jpg","note":"左侧为多个清单，右侧展示所选清单的待办条目与勾选控件。"},
+      {"title":"Meals / 餐食入口","image":"calendar-lists.jpg","note":"侧边导航可见餐食入口；现有照片未拍到餐食详情，仍待补拍。"},
+      {"title":"Photos / 照片","image":"calendar-photos.jpg","note":"设备上的照片区以缩略图网格展示家庭照片。"},
+      {"title":"Settings / 设置","image":"calendar-settings.jpg","note":"设置页为左侧导航与右侧设置项结构。"},
+      {"title":"Connectivity / 连接相关","image":"calendar-connectivity.jpg","note":"照片记录设置界面；连接失败与离线状态未在现有照片中得到证实。"}
+    ]
+  },
+  "lightingStudy": {
+    "title": "环境光下的屏幕呈现",
+    "intro": "新增三张实拍记录了不同室内光线与拍摄条件。照片里的反射、亮部扩散和运动模糊可能受到相机曝光、拍摄角度与屏幕内容影响；这些照片不能单独证明真机观看存在显示缺陷。",
+    "shots": [
+      {"title":"Frame / 较暗环境 · 静态照片","image":"frame-low-light-still.jpg","note":"较暗的室内环境中，相框屏幕显示风景照片；屏幕明显亮于周围环境，底部可见时间与照片信息。"},
+      {"title":"Frame / 较暗环境 · 动态画面","image":"frame-low-light-motion.jpg","note":"同一空间中相框显示人物画面；拍摄图像出现模糊，无法仅凭静帧判断设备播放清晰度。"},
+      {"title":"Calendar / 室内环境 · 任务页","image":"calendar-indoor-light.jpg","note":"室内拍摄的家庭日历任务页；画面中可辨认成员分栏与任务卡片，屏幕亮部在照片里有扩散。"}
+    ],
+    "question": "当设备摆在不同光线、角度与观看距离下，家庭成员是否能迅速读清时间、任务和操作状态？",
+    "validation": "在较暗与较亮的真实室内环境，用相同内容与固定观看距离让参与者找信息；记录正确率、用时和主观可读性。现场肉眼观察，并锁定相机曝光复拍，以区分拍摄现象与真实观看体验。"
+  },
+  "visualAudit": {
+    "title": "跨设备的视觉语言，是否像同一套体验？",
+    "intro": "这是对现有照片的设计评估，不推断团队分工，也不把审美判断写成已验证的可用性问题。照片只能比较静态界面；圆角比例、对齐精度和动效要用屏幕录制与真机复核。",
+    "shots": [
+      {"title":"Frame / 设备设置","image":"frame-settings.jpg","note":"相框设置采用文字列表、线性图标、分栏结构与红色开关。"},
+      {"title":"Frame / 手机 App","image":"frame-import.jpg","note":"相框 App 的照片选择页有大幅预览、缩略图网格与紫色强调操作。"},
+      {"title":"Calendar / 设备 Dashboard","image":"calendar-dashboard.jpg","note":"日历首页以多块卡片呈现日历、倒计时、照片、任务与奖励。"},
+      {"title":"Calendar / 手机 App","image":"calendar-app.jpg","note":"日历 App 的图库页使用粉红色强调、白色筛选胶囊与悬浮底部导航。"}
+    ],
+    "dimensions": [
+      {"name":"信息层级","observation":"相框设置以等间距列表呈现多项控制；日历 Dashboard 同屏放置多张大小相近的卡片。","interpretation":"第一眼重点与主要操作的强弱关系值得进一步梳理。","validation":"在设备前短时查看，让参与者找出当前任务和下一步；观察首视点、完成时间与误读。"},
+      {"name":"版式与对齐","observation":"照片可见列表、分栏、网格和卡片等不同组织方式；拍摄透视会影响边线的视觉判断。","interpretation":"需要检查标题、内容、控件的共同对齐线，以及卡片内外留白是否形成稳定节奏。","validation":"取得正面屏幕截图，做网格叠加与像素级对齐检查；在真机不同距离复核阅读顺序。"},
+      {"name":"形状与色彩","observation":"相框 App 可见紫色强调与较方正的缩略图；日历 App 可见粉红强调、胶囊筛选和更柔和的卡片。","interpretation":"共性组件的圆角、色彩语义与图标笔画可能缺少可辨认的跨产品规则。","validation":"盘点按钮、卡片、标签、导航和状态色，建立组件矩阵；让用户进行同品牌归类和状态识别任务。"},
+      {"name":"动效与反馈","observation":"当前材料均为静态照片，无法观察转场速度、缓动或状态变化。","interpretation":"动效风格是否统一仍是待验证问题，不能从照片下结论。","validation":"录制两款设备和 App 的进入、返回、筛选、完成及失败流程，对照时长、缓动、反馈时机和减少动态效果设置。"}
+    ]
+  },
+  "findings": [
+    {"letter":"A","title":"At-a-glance clarity","cn":"家庭日程信息优先级","observation":"Dashboard 实拍同时呈现日历摘要、照片与任务等模块；周视图还展示成员筛选与时间网格。","hypothesis":"站立、短时查看时，用户可能需要更明确的“下一件事”和本人相关事项。","impact":"若优先级不清晰，家庭成员可能需要额外进入日历或询问他人。","validation":"让不同家庭成员在限时任务中找出下一项安排与负责人；记录完成率、耗时与误读点。","image":"calendar-dashboard.jpg","priority":"高影响 · 高频场景 · 中等实现成本"},
+    {"letter":"B","title":"Feedback & resilience","cn":"联网及异常状态反馈","observation":"Dashboard 照片底部可见“No network connection. Please connect to continue.”提示；照片没有记录触发原因、可重试路径或离线可用范围。","hypothesis":"当网络不稳定时，用户可能需要更明确地知道当前状态、失败原因、重试方式与仍可使用的内容。","impact":"若状态反馈不足，照片导入或家庭协作可能被误认为已完成。","validation":"在模拟断网与恢复网络的可用性测试中，观察用户能否说明状态、选择重试，并找到离线可用功能。","image":"calendar-dashboard.jpg","priority":"潜在高影响 · 频率待测 · 中等实现成本"},
+    {"letter":"C","title":"Shared family workflows","cn":"多成员任务与日程协作","observation":"日历顶部有成员筛选入口；任务页面按成员分栏，显示任务卡片、星星数与勾选控件。","hypothesis":"多人共用设备时，筛选生效范围、任务归属与完成反馈可能需要更强的可见性。","impact":"误认负责人或完成状态可能造成重复安排与遗漏。","validation":"邀请家长与孩子分别完成创建、筛选、勾选与复核任务；记录归属判断、操作路径和误触。","image":"calendar-indoor-light.jpg","priority":"高影响 · 高频场景 · 中等实现成本"}
+  ],
+  "opportunities": [
+    {"number":"01","title":"让今日重点先于完整日历出现","detail":"在 Dashboard 先呈现下一项安排、负责人和直接操作；完整周视图保留在下一层。","task":"早晨离家前，找出下一项家庭安排并说明谁负责。","metric":"任务完成率、找到信息的用时、负责人判断准确率。"},
+    {"number":"02","title":"把连接状态变成可行动的信息","detail":"概念方向：区分连接中、失败与离线；展示可能原因、重试入口和离线可用内容。现有素材未证明产品存在此缺陷。","task":"模拟网络中断后，判断照片是否已上传，并找到继续使用或重试的方法。","metric":"状态理解正确率、重试入口发现率、错误完成判断次数。"},
+    {"number":"03","title":"让成员与事件筛选始终可见","detail":"在日历顶部保留当前筛选条件、结果数量与一键重置；筛选变化给出明确反馈。","task":"只查看某位成员的今日事件，然后恢复全家视图。","metric":"筛选生效识别率、重置成功率、误以为事件消失的次数。"},
+    {"number":"04","title":"区分管理照片与欣赏照片","detail":"相框的播放状态尽量保持沉浸；图库、导入和设置集中在清晰的管理入口，并提供返回播放。","task":"从播放中的照片进入相册管理，再回到原来的观看状态。","metric":"往返任务完成率、返回用时、误触播放控制次数。"},
+    {"number":"05","title":"建立跨设备与 App 的视觉规则","detail":"先统一信息层级、网格与对齐、圆角级别、色彩语义和图标规范；再为进入、返回、完成与失败状态定义一致的动效与反馈规则。保留相框沉浸观看和日历快速协作各自的场景需要。","task":"交替使用两款设备及对应 App，定位同类操作、辨认状态，并描述切换时是否能预测控件行为。","metric":"同类操作识别率、状态判断正确率、跨端任务完成时间、主观一致性评价。"}
+  ],
+  "productPrd": {
+    "version": "V0.1 · Independent Proposal",
+    "title": "从家庭事务管理，走向家庭生活交互空间",
+    "positioning": "A Living Space for Family Life",
+    "statement": "让家人在公共空间中快速了解共同生活，同时自主决定哪些信息只属于自己。相框的记忆价值与日历的协作价值可探索共同的体验语言；这里不假定两款产品已经打通。",
+    "boundary": "这是基于用户提供的《家庭日历产品重新定义 PRD》整理的独立提案，未经过 Whale TV 产品、技术或用户研究验证。P0 / P1 / P2 是提案优先级，不代表公司路线图。",
+    "values": [
+      {"en":"Privacy","cn":"隐私","detail":"区分个人数据、忙碌状态与家庭共享；公共屏幕默认避免暴露私人详情。"},
+      {"en":"Connection","cn":"连接","detail":"优先呈现需要家人共同知道与参与的活动，而不是展示全部数据。"},
+      {"en":"Engagement","cn":"参与","detail":"任务与奖励转向正向成长反馈，避免公开排名和单向考核。"},
+      {"en":"Memory","cn":"记忆","detail":"让照片、纪念日与活动记录形成可回看的家庭故事。"}
+    ],
+    "principles": [
+      {"name":"一米视觉原则","far":"远距离：日期、下一项共同活动和状态优先；减少小字与并列卡片。","near":"近距离：进入日历详情、编辑、筛选和权限设置。","test":"在约一米距离测试日期与主要活动识别；记录正确率和时间，三秒与 80% 仅作为草案测试目标。"},
+      {"name":"共享由本人决定","far":"公共展示：仅显示被允许共享的事件；忙碌状态不暴露标题。","near":"个人端：按日历来源设置默认可见性，并允许单条事件覆盖。","test":"创建工作事件并切换可见范围，核对公共屏幕、其他成员视角和原始事件是否符合预期。"},
+      {"name":"家庭参与胜过任务考核","far":"展示共同活动和积极反馈，不以排行榜定义家庭关系。","near":"参与者可查看任务、完成条件与奖励关系。","test":"让家长与孩子分别解释任务归属、完成反馈和奖励，不预设游戏化能提升参与。"}
+    ],
+    "architecture": [
+      {"name":"Home","cn":"家庭首页","from":"Dashboard · Meals 摘要 · Members 摘要","purpose":"一眼看懂今天、下一步和共同记忆。"},
+      {"name":"Calendar","cn":"家庭日历","from":"Calendar · 部分 Lists","purpose":"协调时间；区分个人、忙碌与家庭共享事件。"},
+      {"name":"Grow","cn":"家庭成长","from":"Tasks · Rewards · 部分 Lists","purpose":"将任务、挑战与成长反馈放在同一条参与路径。"},
+      {"name":"Memories","cn":"家庭记忆","from":"Photos · 纪念日 · 活动记录","purpose":"把照片与重要日期组织为可回看的经历。"}
+    ],
+    "architectureNote": "Settings 与成员权限保留独立的系统管理入口。上述归属是提案，是否合并、隐藏或保留功能须结合使用数据与技术成本评估。",
+    "visibility": [
+      {"name":"Private","cn":"仅自己可见","public":"公共屏不显示事件详情","detail":"原始日历事件保持不变；仅本人可在有权限的界面查看。"},
+      {"name":"Busy","cn":"仅显示忙碌","public":"可显示忙碌时间段，不显示标题","detail":"成员身份是否显示需可配置，具体规则待隐私评审。"},
+      {"name":"Family","cn":"家庭共享","public":"展示获准共享的名称、时间和参与者","detail":"其他成员能否编辑由权限决定。"}
+    ],
+    "privacyRule": "建议权限优先级：单条事件的明确选择 ＞ 日历来源默认设置 ＞ 系统默认设置。隐藏家庭展示内容不应删除或修改原始事件。外部日历接入、缓存清理与权限隔离需技术评审；不能宣称现有产品已支持。",
+    "phases": [
+      {"phase":"01","priority":"P0 / 核心体验","scope":"一米首页、日历信息简化、可见性模型、成员权限与日历来源策略。","gate":"先验证远距离理解、隐私设置和公共屏展示边界，再决定实现范围。"},
+      {"phase":"02","priority":"P1 / 家庭参与","scope":"共同挑战、成长反馈、照片与活动关联、记忆回顾。","gate":"验证不同年龄成员是否愿意参与，以及奖励是否带来压力。"},
+      {"phase":"03","priority":"P2 / 长期陪伴","scope":"可配置首页、生活回顾、主题与更丰富的互动。","gate":"基于真实使用频率、家庭价值与维护成本决定投入。"}
+    ],
+    "openQuestions": [
+      "现有设备实际支持哪些日历来源、授权方式与权限粒度？",
+      "家庭成员更常远距离浏览，还是近距离触摸？设备通常摆放在哪里？",
+      "不同年龄成员如何理解私人、忙碌和家庭共享？",
+      "照片、任务、奖励、餐食与清单的真实使用频率如何？",
+      "两款产品是否存在账户或内容关系？当前照片无法证明跨产品同步。"
+    ],
+    "document": "whale-calendar-prd-v0.1.html"
+  }
+}
