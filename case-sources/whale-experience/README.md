@@ -1,6 +1,6 @@
 # Whale Framely — Experience Review
 
-独立产品体验研究，非 Whale TV 官方页面。页面文字、3W2H 决策摘要、叙事过渡与照片映射位于 `src/whale-content.json`，设备实拍位于 `public/images/whale/`，九张用户提供的参考图位于 `public/images/references/`。PRD V0.2 位于 `public/whale-calendar-prd-v0.2.md`，同名 HTML 是阅读页；第 17 章为决策摘要、参考图转译与视觉叙事。V0.1 保留作为原始草案。
+独立产品体验研究，非 Whale 官方页面。Whale 是公司品牌；Whale TV 是旗下另一款产品，不在本次评估范围。页面文字、3W2H 决策摘要、叙事过渡与照片映射位于 `src/whale-content.json`，设备实拍位于 `public/images/whale/`，九张用户提供的参考图位于 `public/images/references/`。PRD V0.2 位于 `public/whale-calendar-prd-v0.2.md`，同名 HTML 是阅读页；第 17 章为决策摘要、参考图转译与视觉叙事。V0.1 保留作为原始草案。
 
 ## 本地开发
 
