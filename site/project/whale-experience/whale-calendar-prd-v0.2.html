@@ -7,19 +7,19 @@
 <title>Whale 家庭日历体验提案 · 独立研究 V0.2</title>
 <style>
 :root{font-family:"Noto Sans SC","Microsoft YaHei",system-ui,sans-serif;color:#292824;background:#f6f4ef;font-synthesis:none}
-*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0}a{color:#b94f45}a:focus-visible{outline:3px solid #b94f45;outline-offset:4px}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0}a{color:#c70043}a:focus-visible{outline:3px solid #c70043;outline-offset:4px}
 .top{position:sticky;top:0;z-index:2;background:#f6f4efed;border-bottom:1px solid #ddd9d0;backdrop-filter:blur(12px)}
 .top-inner{max-width:1120px;margin:auto;padding:16px 28px;display:flex;justify-content:space-between;gap:20px;align-items:center}
 .top a{text-decoration:none;font-size:13px;font-weight:650}.top span{font-size:11px;letter-spacing:.14em;color:#756f69}
-main{max-width:1120px;margin:auto;padding:60px 28px 100px}.eyebrow{font-size:11px;letter-spacing:.18em;color:#b94f45;font-weight:700}
-.notice{max-width:760px;margin:0 0 60px;padding:20px 24px;border-left:3px solid #c86659;background:#fff;border-radius:0 10px 10px 0;line-height:1.8;color:#585550}
+main{max-width:1120px;margin:auto;padding:60px 28px 100px}.eyebrow{font-size:11px;letter-spacing:.18em;color:#c70043;font-weight:700}
+.notice{max-width:760px;margin:0 0 60px;padding:20px 24px;border-left:3px solid #ff0055;background:#fff;border-radius:0 10px 10px 0;line-height:1.8;color:#585550}
 .article{max-width:760px}.article h1{font-size:clamp(28px,4vw,44px);line-height:1.22;letter-spacing:-.035em;margin:70px 0 26px}.article h1:first-child{margin-top:0}.article h2{font-size:clamp(21px,2.4vw,28px);line-height:1.35;margin:48px 0 18px}.article h3{font-size:19px;margin:36px 0 14px}
 .article p,.article li{font-size:15px;line-height:1.9;color:#4a4844}.article p{margin:0 0 18px}.article ul,.article ol{padding-left:1.4em;margin:0 0 24px}.article li{padding-left:.2em;margin:7px 0}
-.article strong{color:#252420}.article hr{border:0;border-top:1px solid #ddd9d0;margin:52px 0}.article table{border-collapse:collapse;width:100%;margin:24px 0 34px;background:#fff;font-size:14px}.article th,.article td{padding:12px 14px;border:1px solid #e2ded6;text-align:left;vertical-align:top;line-height:1.6}.article th{background:#eeebe5}.article blockquote{margin:24px 0;padding:6px 20px;border-left:2px solid #c86659;background:#fff}.article code{font-family:ui-monospace,monospace;font-size:.88em}.article img{max-width:100%;height:auto}
+.article strong{color:#252420}.article hr{border:0;border-top:1px solid #ddd9d0;margin:52px 0}.article table{border-collapse:collapse;width:100%;margin:24px 0 34px;background:#fff;font-size:14px}.article th,.article td{padding:12px 14px;border:1px solid #e2ded6;text-align:left;vertical-align:top;line-height:1.6}.article th{background:#eeebe5}.article blockquote{margin:24px 0;padding:6px 20px;border-left:2px solid #ff0055;background:#fff}.article code{font-family:ui-monospace,monospace;font-size:.88em}.article img{max-width:100%;height:auto}
 footer{border-top:1px solid #ddd9d0;padding:25px 28px;color:#77716a;font-size:12px}footer div{max-width:1120px;margin:auto}
 @media(max-width:600px){.top-inner{padding:14px 18px}.top span{font-size:9px}main{padding:42px 18px 70px}.notice{margin-bottom:40px}.article h1{margin-top:56px}.article table{display:block;overflow-x:auto;white-space:nowrap}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
-.article h2#executive-assessment{background:radial-gradient(circle at 83% 35%,#f4d9cc,transparent 34%),radial-gradient(circle at 58% 90%,#e7dfeb,transparent 37%),#f3f1ec;padding:38px 34px;margin-top:44px;border-radius:4px}.article h2#executive-assessment+p{font-size:17px;color:#292824}.article h1#v0\.2{max-width:700px}.article img{border:1px solid #e6e1da;background:#fff}@media(max-width:600px){.article h2#executive-assessment{padding:25px 20px}}
+.article h2#executive-assessment{background:radial-gradient(circle at 83% 35%,#f8d8e4,transparent 34%),radial-gradient(circle at 58% 90%,#e7dfeb,transparent 37%),#f3f1ec;padding:38px 34px;margin-top:44px;border-radius:4px}.article h2#executive-assessment+p{font-size:17px;color:#292824}.article h1#v0\.2{max-width:700px}.article img{border:1px solid #e6e1da;background:#fff}@media(max-width:600px){.article h2#executive-assessment{padding:25px 20px}}
 </style>
 </head>
 <body>
@@ -853,7 +853,7 @@ footer{border-top:1px solid #ddd9d0;padding:25px 28px;color:#77716a;font-size:12
 <h2 id="section-36">14.4 联网与离线状态</h2>
 <p>无网络提示的照片证明界面存在该状态，不证明所有失败原因。设计方向是把“连接中、连接失败、离线浏览、已恢复”区分开，并明确上传是否暂停、已有内容是否可用、重试会不会重复提交。错误文案要可行动；恢复后给出最终结果，而不只消失提示。测试覆盖 Wi-Fi 不可用、弱网、设备与 App 状态不一致、重试后成功和重试后仍失败。离线范围需技术确认。</p>
 <h1 id="section-37">15. 跨设备品牌语言与设计规范提案</h1>
-<p><strong>品牌归属核对。</strong> Whale 是公司品牌；Whale TV 是旗下另一款产品，不是本次评估的相框或家庭日历。用户另提供的 <a href="images/brand/whale-tv-logo-pink.svg">Whale TV 粉色字标</a> 在 SVG 中使用 <code>#FF0055</code>（原码 <code>#f05</code>）。它提供品牌资产审计线索，但不能直接当作 Whale 公司或 Framely 的官方标识、主色。下一步需取得母品牌与各产品的标识、色彩规范，再决定哪些视觉元素能够跨产品共享。本案页面的珊瑚色属于独立提案的编辑设计，不代表官方色值。</p>
+<p><strong>品牌归属核对。</strong> Whale 是公司品牌；Whale TV 是旗下另一款产品，不是本次评估的相框或家庭日历。用户另提供的 <a href="images/brand/whale-tv-logo-pink.svg">Whale TV 粉色字标</a> 在 SVG 中使用 <code>#FF0055</code>（原码 <code>#f05</code>）。本案把该粉色用于进度、线条和大字强调，小字号采用更深的同色系以保证可读；这是独立研究的视觉编排，不等于 Whale 公司或 Framely 的官方主色。该字标保留为品牌资产对照，不冒用为本案页眉 Logo。下一步需取得母品牌与各产品的标识、色彩规范，再决定哪些视觉元素能够跨产品共享。</p>
 <h2 id="section-38">15.1 诊断框架</h2>
 <p>两款设备及 App 在层级、居中和边距、圆角比例、色彩密度、图标与动效反馈上呈现较大差异，降低了用户对“同一家族产品”的感知。作为视觉评估，这一判断可由并列截图讨论；具体不一致项需要逐屏标注和设计令牌审计。不能据此断言由两个团队制作。</p>
 <h2 id="section-39">15.2 共用规则</h2>
