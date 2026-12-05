@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="color-scheme" content="light">
-<title>家庭日历产品重新定义 PRD · 独立提案 V0.2</title>
+<title>Whale 家庭日历体验提案 · 独立研究 V0.2</title>
 <style>
 :root{font-family:"Noto Sans SC","Microsoft YaHei",system-ui,sans-serif;color:#292824;background:#f6f4ef;font-synthesis:none}
 *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0}a{color:#b94f45}a:focus-visible{outline:3px solid #b94f45;outline-offset:4px}
@@ -19,18 +19,20 @@ main{max-width:1120px;margin:auto;padding:60px 28px 100px}.eyebrow{font-size:11p
 footer{border-top:1px solid #ddd9d0;padding:25px 28px;color:#77716a;font-size:12px}footer div{max-width:1120px;margin:auto}
 @media(max-width:600px){.top-inner{padding:14px 18px}.top span{font-size:9px}main{padding:42px 18px 70px}.notice{margin-bottom:40px}.article h1{margin-top:56px}.article table{display:block;overflow-x:auto;white-space:nowrap}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+.article h2#executive-assessment{background:radial-gradient(circle at 83% 35%,#f4d9cc,transparent 34%),radial-gradient(circle at 58% 90%,#e7dfeb,transparent 37%),#f3f1ec;padding:38px 34px;margin-top:44px;border-radius:4px}.article h2#executive-assessment+p{font-size:17px;color:#292824}.article h1#v0\.2{max-width:700px}.article img{border:1px solid #e6e1da;background:#fff}@media(max-width:600px){.article h2#executive-assessment{padding:25px 20px}}
 </style>
 </head>
 <body>
 <header class="top"><div class="top-inner"><a href="/project/whale-experience/#product-prd">← 返回体验研究</a><span>INDEPENDENT PROPOSAL / V0.2</span></div></header>
 <main>
-<p class="eyebrow">PRODUCT REDEFINITION & EXPERIENCE STRATEGY</p>
+<p class="eyebrow">EXPERIENCE REVIEW / DECISION MEMO</p>
 <aside class="notice">这是面试讨论用的独立产品提案，不代表 Whale TV 官方战略、已确认的产品缺陷、已实现功能或开发计划。文中的体验判断、优先级与目标均需真机试用、用户研究及技术评审。</aside>
 <article class="article"><h1 id="v0.2">独立产品体验评估与设计提案 · V0.2</h1>
-<p>本文由用户提供的 PRD 草案、设备与 App 实拍及有限真机观察整理，供面试讨论；不代表 Whale TV 官方战略、已完成用户研究或已确认的开发计划。前 12 章为战略草案，第 13–16 章补充证据边界、UI/UX 方案和品牌系统。</p>
+<p>本文由用户提供的 PRD 草案、设备与 App 实拍及有限真机观察整理，供面试讨论；不代表 Whale TV 官方战略、已完成用户研究或已确认的开发计划。前 12 章为战略讨论背景；第 13–16 章补充证据与方案，第 17 章给出面向决策者的 3W2H。</p>
 <hr />
 <h2 id="executive-assessment">面试决策摘要 / Executive assessment</h2>
-<p><strong>专业判断：</strong> 当前照片与有限真机观察支持一份聚焦的体验改进提案，尚不足以证明“全面重定义产品”或“合并一级功能”是正确决策。优先讲清照片、今日安排和家庭任务三条真实任务，以及每条任务的现状证据、设计方向与验证方法。</p>
+<p>**30 秒读法：**先看实拍里能确认的现象，再问家庭任务会不会受影响；用小范围概念与任务测试判断是否值得实施。当前证据支持聚焦改进，尚不足以批准全面重构。</p>
+<p>**故事线：**看见（实拍） → 提问（假设） → 试做（交互概念） → 决策（实施门槛）。弥散渐变只用于章节节奏，不承担事实证明。</p>
 <table>
 <thead>
 <tr>
@@ -62,7 +64,7 @@ footer{border-top:1px solid #ddd9d0;padding:25px 28px;color:#77716a;font-size:12
 </tr>
 </tbody>
 </table>
-<p><strong>阅读建议：</strong> 第 13–16 章是本轮重点修订，给出证据边界、UI/UX 解决案例、品牌规范和优先级。前 12 章保留原始产品战略草案，作为讨论背景；其中人物、功能与目标均不能当成已验证结论。</p>
+<p><strong>阅读建议：</strong> 先读第 17 章的 3W2H 决策摘要与参考图转译；第 13–16 章补充证据边界、UI/UX 解决案例、品牌规范和优先级。前 12 章保留原始产品战略草案，作为讨论背景；其中人物、功能与目标均不能当成已验证结论。</p>
 <h1 id="whale">WHALE</h1>
 <h2 id="prd">家庭日历体验改进 PRD 草案</h2>
 <p><strong>Product Redefinition &amp; Experience Strategy</strong></p>
@@ -940,6 +942,227 @@ footer{border-top:1px solid #ddd9d0;padding:25px 28px;color:#77716a;font-size:12
 </table>
 <p><strong>最小交付包。</strong> 每条优先需求需交付：现状证据、目标任务、状态图、正常与异常流程、设备与 App 文案、触控和键盘规则、隐私边界、工程依赖、测试脚本、验收标准。完成后先做小范围原型测试，再决定是否进入开发。</p>
 <p><strong>待人工核实。</strong> 更新提示的触发和停留规则；相框可用的输入方式；照片上传管线与离线缓存；两款产品是否共用账户、组件或团队；日历来源与权限模型；设备放置距离；素材公开使用范围。所有这些均不能由当前照片确定。</p>
+<hr />
+<h1 id="w2h">17. 决策摘要：3W2H 与参考图转译</h1>
+<p>给决策者的判断：先验证照片、今日安排与跨端反馈，再决定改版范围。四个小任务切片已写明谁受影响、如何测试及投入边界；具体成本和排期需工程评估。</p>
+<p>**本轮请求的决策：**批准四个小范围验证任务和跨端组件盘点；暂不把战略愿景当作已确认的产品改版范围。下列投入均为相对假设，不能替代工程排期。</p>
+<h2 id="section-42">17.1 相框：保住照片主体</h2>
+<p>**建议顺序：**P0 · 先试</p>
+<table>
+<thead>
+<tr>
+<th>3W2H</th>
+<th>决策信息</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Why / 为什么</td>
+<td>设备实拍中的中央控制面板覆盖人物与构图；这是可见的界面冲突，观看干扰程度待测。</td>
+</tr>
+<tr>
+<td>What / 改什么</td>
+<td>把常用操作放到边缘；危险操作进入二级管理层，欣赏态自动收起控制。</td>
+</tr>
+<tr>
+<td>Who / 为谁、谁负责</td>
+<td>相框观看者、上传照片的家人；设备交互与视觉设计负责人。</td>
+</tr>
+<tr>
+<td>How / 怎么实施与验证</td>
+<td>以现有照片做两版可点击原型，分别执行喜欢、旋转、加入相册、返回播放；记录遮挡面积和误触。</td>
+</tr>
+<tr>
+<td>How much / 投入边界</td>
+<td>低至中等投入假设：前端布局与交互调整；需确认遥控器、触摸及旧机型适配。</td>
+</tr>
+</tbody>
+</table>
+<p>**进入实施的门槛：**若新方案不降低任务完成率，且明显减少主体遮挡，再进入工程评估。</p>
+<p><strong>证据与参考：</strong><a href="images/whale/frame-controls.jpg">现有界面实拍</a> · <a href="images/references/photo-edge-controls.jpg">设计参考</a>。参考图仅提供结构启发，不代表 Whale 现有功能或本案原创。</p>
+<h2 id="section-43">17.2 照片交接：每一步都说清楚</h2>
+<p>**建议顺序：**P0 · 先试</p>
+<table>
+<thead>
+<tr>
+<th>3W2H</th>
+<th>决策信息</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Why / 为什么</td>
+<td>真机可见左上角更新提示；App 选择、历史与设备播放均有画面，但现有证据无法证明各阶段反馈被用户理解。</td>
+</tr>
+<tr>
+<td>What / 改什么</td>
+<td>把已选择、上传中、设备已接收、展示中、失败待重试分成可识别状态，并保留发送记录。</td>
+</tr>
+<tr>
+<td>Who / 为谁、谁负责</td>
+<td>手机上传者与设备旁的观看者；App、设备端及服务端负责人。</td>
+</tr>
+<tr>
+<td>How / 怎么实施与验证</td>
+<td>画出状态机和跨端提示，在弱网/断网原型中发送同一张照片，让两位参与者分别说出状态、找到照片和恢复入口。</td>
+</tr>
+<tr>
+<td>How much / 投入边界</td>
+<td>中至高投入假设：需核对现有上传协议、队列、回执和离线缓存；不能只改文案。</td>
+</tr>
+</tbody>
+</table>
+<p>**进入实施的门槛：**若现有技术无法区分“设备接收”和“已展示”，先收窄状态承诺。</p>
+<p><strong>证据与参考：</strong><a href="images/whale/frame-import.jpg">现有界面实拍</a> · <a href="images/references/album-creation.jpg">设计参考</a>。参考图仅提供结构启发，不代表 Whale 现有功能或本案原创。</p>
+<h2 id="section-44">17.3 家庭日历：一米看今天</h2>
+<p>**建议顺序：**P0 · 先试</p>
+<table>
+<thead>
+<tr>
+<th>3W2H</th>
+<th>决策信息</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Why / 为什么</td>
+<td>首页多模块并列、周视图信息密集；远距离是否找不到下一件事尚需实测。</td>
+</tr>
+<tr>
+<td>What / 改什么</td>
+<td>公共屏先显示下一项、时间、负责人和必要操作；触摸后进入完整日历，筛选显示生效范围与重置。</td>
+</tr>
+<tr>
+<td>Who / 为谁、谁负责</td>
+<td>经过设备的家庭成员与负责维护日程的家长；日历产品、设计和隐私负责人。</td>
+</tr>
+<tr>
+<td>How / 怎么实施与验证</td>
+<td>在真实摆放距离做“说出下一件事与负责人”任务；近距离完成成员筛选、返回全家视图，并检查私人事件遮蔽。</td>
+</tr>
+<tr>
+<td>How much / 投入边界</td>
+<td>中等投入假设：首页信息规则、筛选状态与权限显示需联合评审；先以原型验证，不先改导航。</td>
+</tr>
+</tbody>
+</table>
+<p>**进入实施的门槛：**若不同成员都能读懂下一步且不误露私人标题，再讨论首页实施。</p>
+<p><strong>证据与参考：</strong><a href="images/whale/calendar-dashboard.jpg">现有界面实拍</a> · <a href="images/references/calendar-hierarchy.jpg">设计参考</a>。参考图仅提供结构启发，不代表 Whale 现有功能或本案原创。</p>
+<h2 id="section-45">17.4 跨产品：统一规则而非统一皮肤</h2>
+<p>**建议顺序：**P1 · 并行盘点</p>
+<table>
+<thead>
+<tr>
+<th>3W2H</th>
+<th>决策信息</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Why / 为什么</td>
+<td>两款设备及 App 的色彩、圆角、卡片与图标处理可见差异；动效一致性尚无录屏证据。</td>
+</tr>
+<tr>
+<td>What / 改什么</td>
+<td>建立字体层级、间距、圆角、语义色、图标、状态和动效的四端组件矩阵；允许相框与日历有不同内容密度。</td>
+</tr>
+<tr>
+<td>Who / 为谁、谁负责</td>
+<td>两条产品线的设计、前端和品牌负责人；最终审阅人。</td>
+</tr>
+<tr>
+<td>How / 怎么实施与验证</td>
+<td>同一操作并排盘点四端界面，先选按钮、筛选、状态提示、卡片四类组件做设计令牌与示例页，再做品牌归类和状态识别测试。</td>
+</tr>
+<tr>
+<td>How much / 投入边界</td>
+<td>中等、分阶段投入假设：先盘点与试点，组件迁移范围待代码库与版本节奏核定。</td>
+</tr>
+</tbody>
+</table>
+<p>**进入实施的门槛：**试点组件可跨端复用，且状态含义不被误读，再扩大治理。</p>
+<p><strong>证据与参考：</strong><a href="images/whale/calendar-app.jpg">现有界面实拍</a> · <a href="images/references/calendar-mobile-agenda.jpg">设计参考</a>。参考图仅提供结构启发，不代表 Whale 现有功能或本案原创。</p>
+<h2 id="section-46">17.5 参考图如何落到界面规则</h2>
+<table>
+<thead>
+<tr>
+<th>参考</th>
+<th>可借鉴的原则</th>
+<th>本案落地动作</th>
+<th>不照搬或需核实</th>
+<th>图</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>01 / 照片内容优先</td>
+<td>照片区域持续占据主视野，常用操作退到边缘。</td>
+<td>相框欣赏态保留完整照片；喜欢与调整放在底部边缘，删除进入二级管理。</td>
+<td>不复制邮票装饰、卡片造型与图标。</td>
+<td><a href="images/references/photo-edge-controls.jpg">查看参考图</a></td>
+</tr>
+<tr>
+<td>02 / 相册作为明确入口</td>
+<td>相册与单张照片是不同层级，创建入口可被一眼找到。</td>
+<td>App 发送前明确“发到哪一本相册”；设备端允许从更新提示返回新增内容。</td>
+<td>书本拟物视觉仅作信息架构启发，不照搬。</td>
+<td><a href="images/references/album-creation.jpg">查看参考图</a></td>
+</tr>
+<tr>
+<td>03 / 浏览与操作分层</td>
+<td>浏览时主体完整，动作按频率和风险分层。</td>
+<td>相框的喜欢可直达，隐藏与删除需确认；管理态与欣赏态有明确返回。</td>
+<td>不复制堆叠翻页动效，需在设备性能上验证。</td>
+<td><a href="images/references/photo-browse.jpg">查看参考图</a></td>
+</tr>
+<tr>
+<td>04 / 下一项先于日历总览</td>
+<td>日期、下一项、辅助事件构成可扫描的阅读顺序。</td>
+<td>家庭日历公共屏先呈现时间、下一安排和负责人；完整周视图留给近距离操作。</td>
+<td>工作日历的信息密度与 AI 面板不直接移植。</td>
+<td><a href="images/references/calendar-hierarchy.jpg">查看参考图</a></td>
+</tr>
+<tr>
+<td>05 / 手机端时间线</td>
+<td>按时间顺序浏览并区分行动与完成状态。</td>
+<td>App 今日页让家长快速核对下一项、负责人和完成状态；筛选必须显示范围。</td>
+<td>不复制个人效率工具的标签数量与图标语言。</td>
+<td><a href="images/references/calendar-mobile-agenda.jpg">查看参考图</a></td>
+</tr>
+<tr>
+<td>06 / 家庭模块的语义边界</td>
+<td>日历、任务、奖励、照片有不同任务目标，不能只用颜色区分。</td>
+<td>在 PRD 中分别写出入口、主任务、反馈和权限，再评估是否需要合并导航。</td>
+<td>宣传图不能证明真实使用频率、满意度或现有数据同步。</td>
+<td><a href="images/references/family-feature-map.jpg">查看参考图</a></td>
+</tr>
+<tr>
+<td>07 / 手机与设备的职责</td>
+<td>手机适合创建和管理，家庭屏适合公共浏览和短操作。</td>
+<td>给照片发送与家庭日程分别定义手机端确认、设备端接收及失败恢复。</td>
+<td>图中宣称的集成能力需以现有产品和技术资料核实。</td>
+<td><a href="images/references/family-mobile-map.jpg">查看参考图</a></td>
+</tr>
+<tr>
+<td>08 / 弥散色块与清晰信息</td>
+<td>大面积留白与明确标题先建立阅读秩序，渐变只聚焦一处。</td>
+<td>报告的章节过渡用浅色弥散背景；现有产品实拍保持中性底色。</td>
+<td>不引用画面中的医疗数据、商业成绩或功能声明。</td>
+<td><a href="images/references/gradient-layout.jpg">查看参考图</a></td>
+</tr>
+<tr>
+<td>09 / 轻量状态的情绪层</td>
+<td>柔和色彩可区分阅读节奏，状态含义仍由文字与控件承担。</td>
+<td>概念区的连接状态保留清楚的文案、重试和离线入口；色彩只作为辅助。</td>
+<td>不复制医疗含义、数字、点阵字或动效。</td>
+<td><a href="images/references/gradient-detail.jpg">查看参考图</a></td>
+</tr>
+</tbody>
+</table>
+<h2 id="section-47">17.6 视觉叙事：让结论有呼吸感</h2>
+<p>阅读节奏按“看见 → 提问 → 试做 → 决策”展开。设备实拍始终使用中性底，确保事实与概念分离；弥散渐变只出现在章节过渡和独立概念的辅助区域，文本保持清晰对比。</p>
+<p><a href="images/references/gradient-layout.jpg">浅底与局部色块参考</a>展示留白与单点聚焦；<a href="images/references/gradient-detail.jpg">轻量状态参考</a>展示色彩只辅助状态。两图均为第三方健康产品视觉参考，其中的医疗内容与数据不用于 Whale 论证。</p>
+<p>**证据边界：**这些参考图来自用户提供目录。原作者、授权和公开发布来源尚未核实；产品宣传图不能证明功能已经在所体验的设备上实现，也不能证明使用频率或业务效果。</p>
 </article>
 </main>
 <footer><div>© 2026 BANCI · Independent Product Experience Study</div></footer>
