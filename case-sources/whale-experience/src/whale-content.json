@@ -66,6 +66,40 @@
       "en": "PRD"
     }
   ],
+  "prdRequirements": [
+    {
+      "id": "FR-01—04",
+      "title": "相框：欣赏与管理分层",
+      "trigger": "播放中唤出边缘控制；进入调整态显示取消与完成。",
+      "exception": "删除须二次确认；未保存操作不因超时丢失。",
+      "acceptance": "照片主体持续可见，测试者能辨认当前模式并返回播放。",
+      "image": "frame-controls.jpg"
+    },
+    {
+      "id": "PH-01—05",
+      "title": "照片：App 到设备的状态交接",
+      "trigger": "待提交、传输中、设备已接收、可查看、失败待重试分阶段表达。",
+      "exception": "没有可靠回执时不显示“可查看”；断网重试避免重复入库。",
+      "acceptance": "发送者能判断照片所在阶段，观看者能从更新提示找到新照片。",
+      "image": "frame-import.jpg"
+    },
+    {
+      "id": "CA-01—04",
+      "title": "日历：一米处读懂今日",
+      "trigger": "首屏显示下一项、时间、负责人和主操作；近距进入完整周历。",
+      "exception": "空日程、冲突事件、筛选状态与私人事件均有明确展示规则。",
+      "acceptance": "成员能说出何时、何事、谁负责，并在筛选后恢复全家视图。",
+      "image": "calendar-dashboard.jpg"
+    },
+    {
+      "id": "TA-01—04",
+      "title": "任务：归属、确认与奖励闭环",
+      "trigger": "任务显示负责人、条件和截止时间；完成与确认分状态。",
+      "exception": "撤销与重复点击不重复计数；权限和儿童账号方案待核实。",
+      "acceptance": "家长与孩子在两端均能解释任务和奖励当前状态。",
+      "image": "calendar-members.jpg"
+    }
+  ],
   "products": [
     {
       "name": "Whale Frame",
@@ -389,7 +423,7 @@
   ],
   "productPrd": {
     "version": "V0.3 · Independent Decision Proposal",
-    "title": "四个可验证切片，连接照片与家庭日常",
+    "title": "四个可验证的体验切片",
     "positioning": "From Evidence to Product Decisions",
     "statement": "先用现状与同类对照确定任务边界，再验证照片发送、相框欣赏、今日安排、成员任务四条路径。PRD 是本案例的最终决策提案。",
     "boundary": "最后呈现的独立 PRD V0.3：把实拍事实、同类参照、设计假设、验收条件与决策门槛连接起来；不代表 Whale 官方战略或已批准开发。",
