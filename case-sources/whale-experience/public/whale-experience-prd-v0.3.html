@@ -21,8 +21,9 @@
 .prd-section table{border-collapse:collapse;width:100%;margin:25px 0 42px;font-size:12px;line-height:1.7;background:#fff}.prd-section th,.prd-section td{padding:16px 17px;text-align:left;vertical-align:top;border-bottom:1px solid #e2dfdc}.prd-section th{background:#f0e8ea;font-size:11px;color:#993148;letter-spacing:.04em}.prd-section td:first-child{font-weight:650;min-width:125px}.prd-section tr:last-child td{border-bottom:0}
 .prd-section p:has(>img){margin:38px 0 0;background:#ebe9e6;padding:14px}.prd-section img{width:100%;max-height:390px;object-fit:contain;display:block}.prd-section p:has(>img)+p{font-size:11px;color:#6b6967;margin:7px 0 30px;font-style:normal}
 .prd-section a{color:#a40038}.footer{padding:40px clamp(24px,4vw,72px);display:flex;justify-content:space-between;gap:25px;flex-wrap:wrap;font-size:11px;color:#777;background:#faf9f7}
+.prd-section:last-child{margin:0 -36px 70px;padding:65px 36px 75px;border-bottom:0;background:radial-gradient(circle at 82% 30%,#f7dce5,transparent 36%),#faf9f7}.prd-section:last-child h2{font-size:clamp(18px,2vw,24px);color:#a40038;letter-spacing:0;margin-bottom:28px}.prd-section:last-child h3{font-size:clamp(36px,4.5vw,60px);border-top:0;padding-top:0;margin:0 0 28px;max-width:800px}.prd-section:last-child>p:first-of-type{font-size:18px;max-width:780px}.prd-section:last-child ol{padding:0;margin:36px 0;list-style:none;counter-reset:closing}.prd-section:last-child li{counter-increment:closing;background:transparent;border-left:0;border-top:1px solid #d8d4d0;padding:19px 0;font-size:14px;max-width:none}.prd-section:last-child li:before{content:'0' counter(closing);font:24px Georgia,serif;color:#c70043;display:inline-block;width:52px}.prd-section:last-child>p:last-child{border-top:2px solid #ff0055;padding-top:20px;font-size:16px;max-width:none}
 @media(max-width:900px){.cover-inner{grid-template-columns:1fr}.cover p:last-child{max-width:630px}.toc{gap:6px 16px}.prd-section{padding:55px 0}.prd-section:first-child{padding-top:45px}}
-@media(max-width:600px){.cover{padding:60px 22px}.layout{padding:0 22px}.topbar{padding:0 22px}.topbar strong{font-size:9px}.prd-section ul{grid-template-columns:1fr}.prd-section table{display:block;overflow-x:auto}.prd-section th,.prd-section td{min-width:145px}.prd-section h3{margin-top:55px}.prd-section img{max-height:290px}}
+@media(max-width:600px){.cover{padding:60px 22px}.layout{padding:0 22px}.topbar{padding:0 22px}.topbar strong{font-size:9px}.prd-section ul{grid-template-columns:1fr}.prd-section table{display:block;overflow-x:auto}.prd-section th,.prd-section td{min-width:145px}.prd-section h3{margin-top:55px}.prd-section img{max-height:290px}.prd-section:last-child{margin:0 -22px 35px;padding:50px 22px}.prd-section:last-child li:before{width:42px}}
 @media(prefers-reduced-motion:reduce){:root{scroll-behavior:auto}}
 </style>
 </head>
@@ -39,7 +40,7 @@
 <a href='#chapter-05'><span>04</span>四个产品切片：从判断到需求</a>
 <a href='#chapter-06'><span>05</span>横向规则：品牌、连接和隐私</a>
 <a href='#chapter-07'><span>06</span>验证计划、决策门槛与不做的事</a>
-<a href='#chapter-08'><span>07</span>面试时建议这样收束</a></nav><main class="chapters"><section id='chapter-01' class='prd-section'><h2 id="executive-brief">决策摘要 / Executive Brief</h2>
+<a href='#chapter-08'><span>07</span>建议决策</a></nav><main class="chapters"><section id='chapter-01' class='prd-section'><h2 id="executive-brief">决策摘要 / Executive Brief</h2>
 <p><strong>建议批准四个小范围验证，而非直接批准全产品改版。</strong> 相框先验证「照片始终是主角」与「从 App 发送后知道是否到达」；日历先验证「一米外看懂今天」与「多人任务的归属和反馈」。品牌视觉令牌随这四条路径统一，不另起一套仅供展示的皮肤。通过任务完成、状态理解和工程评估后，再决定是否调整导航与产品定位。</p>
 <table>
 <thead>
@@ -478,8 +479,15 @@
 </tbody>
 </table>
 </section>
-<section id='chapter-08' class='prd-section'><h2 id="section">面试时建议这样收束</h2>
-<p>“我先用真实设备照片划清了可见事实，再用家庭任务和同类产品拆出值得验证的四个切片。小相框让我重新看见‘照片陪伴’与‘多人共享’的尺度差异；PRD 则将每个判断写成状态、交互和测试任务。下一步我最希望与团队核对真实用户路径、工程约束和 Whale 品牌规范，再一起决定哪些提案值得做。”</p>
+<section id='chapter-08' class='prd-section'><h2 id="section">07 / 建议决策</h2>
+<h3 id="section-1">先把四条关键路径做清楚</h3>
+<p>相框让照片被自然看见，家庭日历让下一步被迅速看懂。两款产品需要共同的视觉与状态语言，但改版范围应由真实任务表现和工程约束决定。</p>
+<ol>
+<li><strong>批准小范围验证</strong>：围绕相框欣赏、照片交接、今日安排和成员任务，制作现有版与提案版原型，并在真机上完成对照任务。</li>
+<li><strong>补齐决策依据</strong>：由产品与研究确认真实家庭路径；由工程确认回执、离线、权限和旧机型限制；由品牌团队确认 Whale 母品牌规范。</li>
+<li><strong>以证据决定实施</strong>：逐项比较任务完成、状态理解、误触与观看干扰，再评估成本和排期；未通过验证的方案继续迭代或停止。</li>
+</ol>
+<p><strong>本轮要做的决定</strong>：是否支持上述四条路径进入原型与真机验证。此处不请求直接批准全产品重构。</p>
 </section></main></div>
 <footer class="footer"><span>© 2026 BANCI · Independent Product Experience Study</span><span>Not an official Whale design or publication.</span></footer>
 </body></html>
