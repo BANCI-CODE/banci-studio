@@ -1,0 +1,158 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Whale 家庭设备体验改进 PRD · V0.3</title>
+<style>
+:root{font-family:Inter,"Noto Sans SC","PingFang SC","Microsoft YaHei",sans-serif;color:#252525;background:#f6f5f2}*{box-sizing:border-box}body{margin:0}article{max-width:980px;margin:auto;background:#fff;padding:clamp(24px,6vw,80px)}a{color:#bd0043;text-underline-offset:4px}h1{font-size:clamp(36px,5vw,62px);line-height:1.15;letter-spacing:-.05em}h2{font-size:clamp(26px,3.5vw,39px);line-height:1.3;letter-spacing:-.04em;margin-top:80px;padding-top:22px;border-top:2px solid #ff0055}h3{font-size:24px;margin-top:52px}p,li{line-height:1.85;font-size:15px}strong{font-weight:700}article>p:first-of-type{color:#686868}img{width:100%;max-height:520px;object-fit:contain;background:#eeece8;margin-top:24px}img+p{font-size:12px;color:#777;margin-top:4px}table{border-collapse:collapse;width:100%;margin:24px 0 40px;font-size:13px;line-height:1.7}th,td{text-align:left;vertical-align:top;padding:13px;border-bottom:1px solid #d8d6d2}th{background:#f8eef2}blockquote{border-left:3px solid #ff0055;padding-left:18px;color:#555}a:focus-visible{outline:3px solid #ff0055;outline-offset:3px}@media(max-width:650px){article{padding:24px}table{display:block;overflow-x:auto;white-space:normal}th,td{min-width:160px}h2{margin-top:60px}}
+</style></head><body><article><h1 id="whale-prd">Whale 家庭设备体验改进 PRD</h1>
+<p><strong>V0.3 · 独立面试讨论稿 · 2026-12-06</strong>
+范围：Whale Frame、Whale Framely Calendar 及相关 App 触点。Whale 是公司品牌；Whale TV 是旗下另一款产品，不在此评估范围。本稿不代表 Whale 官方战略、已经批准的功能或已完成的用户研究。</p>
+<h2 id="section">给决策者的 30 秒结论</h2>
+<p><strong>建议批准四个小范围验证，而非直接批准全产品改版。</strong> 相框先验证「照片始终是主角」与「从 App 发送后知道是否到达」；日历先验证「一米外看懂今天」与「多人任务的归属和反馈」。品牌视觉令牌随这四条路径统一，不另起一套仅供展示的皮肤。通过任务完成、状态理解和工程评估后，再决定是否调整导航与产品定位。</p>
+<p><img src="images/whale/frame-display.jpg" alt="相框播放实拍" />
+<em>图 1 · 用户提供的相框实拍。照片是播放内容；此图不证明上传成功率或真实观看行为。</em></p>
+<h2 id="section-1">01 / 现状：我们已经知道什么</h2>
+<table>
+<thead>
+<tr>
+<th>产品</th>
+<th>可观察的基础</th>
+<th>设计评估</th>
+<th>仍缺少的证据</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Whale Frame</td>
+<td>可见播放、照片库、导入与快捷控制；真机试用中更新提示出现在左上角</td>
+<td>中央控制面板在实拍中遮挡照片主体；管理与欣赏的边界值得梳理</td>
+<td>端到端发送、弱网恢复、家庭观看距离、亮暗环境下实测</td>
+</tr>
+<tr>
+<td>Whale Framely Calendar</td>
+<td>可见 Dashboard、日历、按成员分栏的任务、奖励、清单等入口</td>
+<td>公共屏卡片与状态较多；远距离信息层级及跨端视觉一致性需验证</td>
+<td>真实家庭任务流程、权限、筛选反馈、异常恢复、使用频率</td>
+</tr>
+</tbody>
+</table>
+<p>屏幕反光和拍摄溢光会改变照片中的颜色及细字清晰度。动效无法由静态照片判断。以上「摩擦」是设计判断，不是已验证的用户痛点。</p>
+<p><img src="images/whale/calendar-members.jpg" alt="日历任务实拍" />
+<em>图 2 · 设备实拍可见成员分栏、任务与奖励标记；不能据此推断家庭成员理解或完成率。</em></p>
+<h2 id="section-2">02 / 对照：相同任务，不同尺度</h2>
+<table>
+<thead>
+<tr>
+<th>产品 / 官方资料</th>
+<th>公开可核实的机制</th>
+<th>对 Whale 的设计提问</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="https://help.auraframes.com/hc/en-us/articles/360049410694-Aura-Frame-Comparison-Guide-Which-Aura-Frame-Should-I-Choose">Aura Carver</a></td>
+<td>10.1 英寸家庭相框；多人可贡献照片，提供多种分享路径</td>
+<td>投稿者、接收设备、新照片发现是否清楚？</td>
+</tr>
+<tr>
+<td><a href="https://myskylight.com/products/the-skylight-frame">Skylight Frame</a></td>
+<td>10 英寸触控屏；邮件与 App 分享，已加载照片可离线浏览</td>
+<td>低技术门槛的家庭成员如何发送？离线范围如何解释？</td>
+</tr>
+<tr>
+<td><a href="https://news.insta360.com/toast/">Insta360 Toast</a></td>
+<td>3.7 英寸六色 E Ink 小相框；可桌放、磁吸、悬挂，App 可发送照片</td>
+<td>小屏适合一张持续陪伴的照片，大屏适合多人共同看；Whale 是否需要明确自己的空间角色？</td>
+</tr>
+<tr>
+<td><a href="https://hearthdisplay.com/pages/features">Hearth Display</a></td>
+<td>家庭日历、日常流程、任务与奖励</td>
+<td>公共屏上下一步、负责人和完成状态应以什么顺序出现？</td>
+</tr>
+</tbody>
+</table>
+<p>资料核对日期：2026-12-06。这里比较的是<strong>任务模式</strong>，不是产品优劣评分；Whale 的硬件尺寸、离线能力和完整功能需进一步向公司核实。</p>
+<p><img src="images/references/calendar-device-app.jpg" alt="家庭日历设备与手机参考" />
+<em>参考图 A · 用户提供的第三方素材：设备与手机承担不同任务。仅借鉴任务分工，不当作 Whale 界面或同步证据。</em></p>
+<p><img src="images/references/gradient-screen.jpg" alt="弥散渐变大屏参考" />
+<em>参考图 B · 用户提供的第三方素材：留白和单一焦点可为下一步行动提供阅读秩序。作者及公开展示授权待核对。</em></p>
+<h2 id="section-3">03 / 产品机会：为什么、谁、做什么、怎样做、投入多少</h2>
+<h3 id="p0-1">P0-1 相框欣赏与管理分层</h3>
+<ul>
+<li><strong>Why</strong>：现有实拍中的中央控制面板遮挡照片；对家庭相框而言，照片主体的连续可见性值得优先验证。</li>
+<li><strong>Who</strong>：观看者、上传照片的家人；设备交互、视觉设计与前端工程共同负责。</li>
+<li><strong>What</strong>：默认欣赏态保留照片完整；喜欢等低风险操作放在边缘；旋转、隐藏、删除、相册管理进入明确的管理态。</li>
+<li><strong>How</strong>：制作现有/提案两版可点击原型。任务为「喜欢、旋转、加入相册、返回播放」，记录完成率、误触、照片遮挡面积、返回时间与主观干扰评价。</li>
+<li><strong>How much</strong>：先做前端原型与设备性能验证；若触控边缘、安全区或现有导航有硬件约束，再估算开发范围。</li>
+<li><strong>验收条件</strong>：进入与退出管理态有可识别的文字状态；危险操作有确认；退出后照片仍可见；不能以控件隐藏造成操作不可发现。</li>
+</ul>
+<p><img src="images/references/photo-edge-controls.jpg" alt="照片边缘操作参考" />
+<em>参考图 C · 借鉴照片内容优先、控制靠边的原则，不复制第三方图标与视觉。</em></p>
+<h3 id="p0-2-app">P0-2 App 到相框的照片交接</h3>
+<ul>
+<li><strong>Why</strong>：App 选择和设备播放两端有可见界面；左上角更新提示已在真机观察，但完整交接状态仍需记录。</li>
+<li><strong>Who</strong>：照片发送者与相框观看者；App、设备、后端负责人共同核对状态可观测性。</li>
+<li><strong>What</strong>：探索「待提交 → 传输中 → 设备已接收 → 可查看」的状态链。若后端不能确认最后一步，应只表达可确认的状态，不写「已展示」。</li>
+<li><strong>How</strong>：在正常、弱网、中断后恢复三种环境发送单张照片；询问每一步是否完成以及从设备找到照片的路径。</li>
+<li><strong>How much</strong>：先确认现有接口可提供哪些可靠回执；离线队列只在缓存和一致性评审通过后纳入开发。</li>
+<li><strong>验收条件</strong>：状态文案与真实回执对应；失败可重试；重复发送风险可识别；设备更新提示不覆盖照片主体。</li>
+</ul>
+<h3 id="p0-3">P0-3 家庭日历的今日首页</h3>
+<ul>
+<li><strong>Why</strong>：Dashboard 同时包含多类内容；能否在一米处快速判断下一件事尚未经过任务测试。</li>
+<li><strong>Who</strong>：赶时间的家庭成员；产品、视觉、设备交互共同负责。</li>
+<li><strong>What</strong>：第一层只呈现日期、下一项需要注意的安排、负责人和直接行动；完整日历、编辑与筛选留给近距离。</li>
+<li><strong>How</strong>：让不同成员在一米处指出「接下来做什么、谁负责」，再近距离筛选自己并重置；对比现有与提案的正确率、用时和回看次数。</li>
+<li><strong>How much</strong>：先做可用性原型，不预设需要重构全部信息架构。</li>
+<li><strong>验收条件</strong>：今日重点和负责人在首屏可见；内容为空、超时、多个同优先事项时有明确规则；私人事件不会未经授权显示在公共屏。</li>
+</ul>
+<p><img src="images/references/calendar-hierarchy.jpg" alt="日历层级参考" />
+<em>参考图 D · 借鉴日期、下一项与辅助信息的阅读顺序，不照搬第三方密度。</em></p>
+<h3 id="p1-1">P1-1 成员任务与奖励闭环</h3>
+<ul>
+<li><strong>Why</strong>：任务页已经按成员分栏，奖励标记可见；角色理解和完成反馈尚未验证。</li>
+<li><strong>Who</strong>：家长、孩子及其他家庭成员；产品、App、设备和权限负责人。</li>
+<li><strong>What</strong>：任务卡明确负责人、截止、完成条件和奖励；完成后说明是否需要家长确认，避免把奖励当成自动兑现。</li>
+<li><strong>How</strong>：家长创建任务，孩子查找并完成，家长核对；记录归属判断、错误完成、状态理解和恢复情况。</li>
+<li><strong>How much</strong>：先聚焦一种家庭任务；权限和奖励核算由技术与法务/隐私审查后决定扩展。</li>
+<li><strong>验收条件</strong>：各角色看到的任务状态一致且可解释；撤销、重复完成、跨端延迟有反馈。</li>
+</ul>
+<p><img src="images/references/child-tasks.jpg" alt="儿童任务参考" />
+<em>参考图 E · 借鉴任务归属与鼓励反馈的讨论方向，不以宣传图证明游戏化有效。</em></p>
+<h2 id="section-4">04 / 横向规则：品牌、连接和隐私</h2>
+<p><strong>品牌一致性。</strong> 建立 Whale 品牌级字体层级、网格、间距、圆角、图标语法、语义色、动效时长与状态文案。先在四个切片内替换共用组件，逐项对照 Frame、Calendar 与 App。用户提供的粉色 SVG 是 <strong>Whale TV 产品标识</strong>；其色值可作为本案例视觉参考，但不能擅自认定为 Whale 母品牌规范。正式色板需由品牌团队确认。</p>
+<p><strong>连接状态。</strong> 「连接中、连接失败、已恢复、可离线使用」仅是拟议状态。失败界面需说明可确认的原因、重试动作和已验证的离线范围；若原因不可知，文案说“暂时无法连接”，不编造故障原因。</p>
+<p><strong>隐私。</strong> 公共屏默认不展开个人事件详情。具体的私人、忙碌、家庭共享三层可见性是提议，需验证现有权限和外部日历接入方式。隐藏公共显示不得删除原事件。</p>
+<h2 id="section-5">05 / 决策门槛与不做的事</h2>
+<table>
+<thead>
+<tr>
+<th>阶段</th>
+<th>必须拿到的证据</th>
+<th>决策</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>发现</td>
+<td>真实家庭任务记录、原始界面与动效、技术状态与品牌规范</td>
+<td>确认问题优先级，修正原型</td>
+</tr>
+<tr>
+<td>低成本验证</td>
+<td>现有版与提案版任务测试；按角色和环境分组记录，不预设成功数字</td>
+<td>选择保留、迭代或停止各切片</td>
+</tr>
+<tr>
+<td>工程评审</td>
+<td>接口回执、缓存/离线边界、性能、权限与实现成本</td>
+<td>批准范围与排期</td>
+</tr>
+<tr>
+<td>小范围上线</td>
+<td>状态理解、任务完成、误触、反馈与故障恢复的基线比较</td>
+<td>决定是否推广至其他模块</td>
+</tr>
+</tbody>
+</table>
+<p>本轮不承诺账户与照片跨产品同步、不批准全站导航合并、不宣称墨水屏适合替代现有相框，也不以未经核实的 KPI 支撑投资决策。</p>
+<h2 id="section-6">面试时建议这样收束</h2>
+<p>“我先用真实设备照片划清了可见事实，再用家庭任务和同类产品拆出值得验证的四个切片。小相框让我重新看见‘照片陪伴’与‘多人共享’的尺度差异；PRD 则将每个判断写成状态、交互和测试任务。下一步我最希望与团队核对真实用户路径、工程约束和 Whale 品牌规范，再一起决定哪些提案值得做。”</p>
+</article></body></html>

@@ -7,22 +7,32 @@
     },
     {
       "id": "understanding",
-      "label": "产品理解",
-      "en": "Products"
-    },
-    {
-      "id": "scenarios",
-      "label": "家庭场景",
-      "en": "Scenarios"
+      "label": "产品现状",
+      "en": "Current State"
     },
     {
       "id": "walkthrough",
-      "label": "体验走查",
-      "en": "Walkthrough"
+      "label": "界面证据",
+      "en": "Evidence"
+    },
+    {
+      "id": "completeness",
+      "label": "仍需补证",
+      "en": "Evidence Gaps"
+    },
+    {
+      "id": "comparison",
+      "label": "同类对照",
+      "en": "Landscape"
+    },
+    {
+      "id": "scenarios",
+      "label": "家庭任务",
+      "en": "Scenarios"
     },
     {
       "id": "findings",
-      "label": "研究发现",
+      "label": "体验判断",
       "en": "Findings"
     },
     {
@@ -36,24 +46,24 @@
       "en": "Solutions"
     },
     {
-      "id": "product-prd",
-      "label": "产品PRD",
-      "en": "PRD"
-    },
-    {
       "id": "concept",
-      "label": "概念探索",
+      "label": "交互概念",
       "en": "Concept"
     },
     {
       "id": "ecosystem",
-      "label": "生态视角",
+      "label": "系统语言",
       "en": "Ecosystem"
     },
     {
       "id": "closing",
-      "label": "总结",
+      "label": "结论",
       "en": "Closing"
+    },
+    {
+      "id": "product-prd",
+      "label": "最终 PRD",
+      "en": "PRD"
     }
   ],
   "products": [
@@ -378,11 +388,11 @@
     }
   ],
   "productPrd": {
-    "version": "V0.2 · Independent Proposal",
-    "title": "从家庭事务管理，走向家庭生活交互空间",
-    "positioning": "A Living Space for Family Life",
-    "statement": "让家人在公共空间中快速了解共同生活，同时自主决定哪些信息只属于自己。相框的记忆价值与日历的协作价值可探索共同的体验语言；这里不假定两款产品已经打通。",
-    "boundary": "基于实拍、试用观察和用户提供的 PRD 草案形成的独立 V0.2 提案。品牌判断属于设计评估；功能方案、优先级与目标须经用户和技术验证，不代表 Whale 官方计划。",
+    "version": "V0.3 · Independent Decision Proposal",
+    "title": "四个可验证切片，连接照片与家庭日常",
+    "positioning": "From Evidence to Product Decisions",
+    "statement": "先用现状与同类对照确定任务边界，再验证照片发送、相框欣赏、今日安排、成员任务四条路径。PRD 是本案例的最终决策提案。",
+    "boundary": "最后呈现的独立 PRD V0.3：把实拍事实、同类参照、设计假设、验收条件与决策门槛连接起来；不代表 Whale 官方战略或已批准开发。",
     "expertReview": {
       "verdict": "方向值得讨论，但当前证据只支持聚焦的体验改进提案，尚不足以主张全面重定义产品或合并功能。面试中应优先讲清照片、今日安排和家庭任务三条路径，再谈生态愿景。",
       "strengths": "真实设备和 App 画面覆盖主要入口；相框中央面板、更新提示位置与跨端视觉差异有可讨论的证据；方案已对应测试任务。",
@@ -508,7 +518,7 @@
       "相框左上角更新提示的触发时机、停留时间与用户可操作范围是什么？",
       "两款设备及 App 当前是否共用设计令牌、组件与动效规范？"
     ],
-    "document": "whale-calendar-prd-v0.2.html"
+    "document": "whale-experience-prd-v0.3.html"
   },
   "evidenceSummary": {
     "title": "从可见现象进入设计决策",
@@ -567,7 +577,7 @@
     }
   ],
   "referenceStudy": {
-    "intro": "从用户提供的 110 张素材中选出与任务流程或视觉叙事相关的九张图。前七张说明交互结构，后两张说明浅底与局部弥散色彩的编排方式。每张图均标明借鉴点与边界；原作者及公开展示授权待核对。",
+    "intro": "从用户提供的 110 张静态/动图中筛选 24 张，分布在现状、补证、竞品方法和解决案例中。此处继续呈现具体的视觉转译；第三方参考图不是 Whale 现有界面，作者及公开展示授权待核对。",
     "items": [
       {
         "title": "01 / 照片内容优先",
@@ -649,6 +659,141 @@
         "application": "概念区的连接状态保留清楚的文案、重试和离线入口；色彩只作为辅助。",
         "boundary": "不复制医疗含义、数字、点阵字或动效。",
         "source": "用户提供的第三方视觉参考；作者待核对"
+      },
+      {
+        "title": "10 / 公共屏与 App 同场景",
+        "image": "calendar-device-app.jpg",
+        "alt": "设备与手机并置的第三方家庭日历宣传图",
+        "principle": "大屏负责共识，手机负责创建与修改。",
+        "application": "为每条任务写设备端可见状态与 App 端管理状态。",
+        "boundary": "宣传画面不证明真实同步能力。",
+        "source": "用户提供的第三方参考图；作者及公开使用授权待核对"
+      },
+      {
+        "title": "11 / 家庭任务可见性",
+        "image": "child-tasks.jpg",
+        "alt": "儿童与家庭任务屏的第三方宣传图",
+        "principle": "任务归属、完成动作与奖励反馈需要在同一流程里解释。",
+        "application": "先做一个孩子完成家务的垂直切片。",
+        "boundary": "不把儿童形象与游戏化视觉当成有效性证据。",
+        "source": "用户提供的第三方参考图；作者及公开使用授权待核对"
+      },
+      {
+        "title": "12 / 密集卡片的代价",
+        "image": "dense-dashboard.jpg",
+        "alt": "信息密集的第三方日历大屏设计参考",
+        "principle": "功能多不等于第一眼清楚；应建立主次。",
+        "application": "Calendar 首页只突出今日重要事项和直接行动。",
+        "boundary": "不复制卡片数量、排版与色彩。",
+        "source": "用户提供的第三方参考图；作者及公开使用授权待核对"
+      },
+      {
+        "title": "13 / 移动端日程节奏",
+        "image": "mobile-agenda.jpg",
+        "alt": "第三方手机日程界面参考",
+        "principle": "手机可承载连续任务与详细状态。",
+        "application": "App 按时间呈现安排并保留筛选生效提示。",
+        "boundary": "不沿用个人效率工具的信息架构。",
+        "source": "用户提供的第三方参考图；作者及公开使用授权待核对"
+      },
+      {
+        "title": "14 / 共用日历网格",
+        "image": "calendar-grid.jpg",
+        "alt": "第三方家庭日历网格界面参考",
+        "principle": "家庭日历需要成员、时间与事件类型可辨认。",
+        "application": "测试颜色之外的文本和头像提示。",
+        "boundary": "不把其事件类型或账户模型当成 Whale 功能。",
+        "source": "用户提供的第三方参考图；作者及公开使用授权待核对"
+      },
+      {
+        "title": "15 / 周视图到下一步",
+        "image": "week-agenda.jpg",
+        "alt": "简洁的第三方周日程界面参考",
+        "principle": "减少视觉竞争，让下一项安排可定位。",
+        "application": "建立远距首页与近距周视图的层级。",
+        "boundary": "不直接移植手机尺寸与手势。",
+        "source": "用户提供的第三方参考图；作者及公开使用授权待核对"
+      },
+      {
+        "title": "16 / 成员时间轴",
+        "image": "member-timeline.jpg",
+        "alt": "第三方成员与时间轴设计参考",
+        "principle": "成员归属需要持续可见的状态。",
+        "application": "筛选后显示当前成员、结果数和重置入口。",
+        "boundary": "不复制其具体头像或数据。",
+        "source": "用户提供的第三方参考图；作者及公开使用授权待核对"
+      },
+      {
+        "title": "17 / 照片手机端",
+        "image": "photo-mobile.jpg",
+        "alt": "第三方手机相册界面参考",
+        "principle": "发送前选图、发送后查找需要连续的反馈。",
+        "application": "App 明确提交、传输、设备接收等可能状态。",
+        "boundary": "不暗示 Whale 已具备这些状态。",
+        "source": "用户提供的第三方参考图；作者及公开使用授权待核对"
+      },
+      {
+        "title": "18 / 奖励的情绪语气",
+        "image": "reward-tone.jpg",
+        "alt": "第三方儿童奖励产品设计参考",
+        "principle": "鼓励可以柔和，但状态和规则仍需明确。",
+        "application": "奖励页先说清获得条件、归属与可兑换状态。",
+        "boundary": "不采用夸张游戏化装饰。",
+        "source": "用户提供的第三方参考图；作者及公开使用授权待核对"
+      },
+      {
+        "title": "19 / 色彩作为节奏",
+        "image": "gradient-rhythm.jpg",
+        "alt": "第三方弥散渐变视觉参考",
+        "principle": "局部色块帮助讲故事，阅读仍依赖文字层级。",
+        "application": "从证据进入方案的章节过渡使用低强度渐变。",
+        "boundary": "不借用原作的功能或数据。",
+        "source": "用户提供的第三方参考图；作者及公开使用授权待核对"
+      },
+      {
+        "title": "20 / 大屏渐变留白",
+        "image": "gradient-screen.jpg",
+        "alt": "第三方大屏弥散渐变设计参考",
+        "principle": "留白和单个焦点可降低认知负担。",
+        "application": "概念 Demo 只为今日重点或连接状态设置强调区。",
+        "boundary": "不照搬色值、组件或品牌符号。",
+        "source": "用户提供的第三方参考图；作者及公开使用授权待核对"
+      },
+      {
+        "title": "21 / 日历跨屏组合",
+        "image": "calendar-cross-screen.jpg",
+        "alt": "第三方桌面与手机日历组合参考",
+        "principle": "同一任务跨屏时要保持语义与状态一致。",
+        "application": "定义事件、成员、完成和失败的共用词汇。",
+        "boundary": "跨屏画面不证明后端互通。",
+        "source": "用户提供的第三方参考图；作者及公开使用授权待核对"
+      },
+      {
+        "title": "22 / 家庭功能全貌",
+        "image": "family-feature-overview.jpg",
+        "alt": "第三方家庭日历功能总览宣传图",
+        "principle": "模块丰富时更需明确首页聚焦。",
+        "application": "在 PRD 将日历、任务、清单、照片的主任务分开。",
+        "boundary": "不将宣传文案当成用户需求。",
+        "source": "用户提供的第三方参考图；作者及公开使用授权待核对"
+      },
+      {
+        "title": "23 / 日程编辑层级",
+        "image": "editorial-calendar.jpg",
+        "alt": "第三方编辑式日历设计参考",
+        "principle": "编辑动作与浏览状态需要区别。",
+        "application": "公共屏从快速浏览进入明确编辑状态。",
+        "boundary": "不复制桌面交互模式。",
+        "source": "用户提供的第三方参考图；作者及公开使用授权待核对"
+      },
+      {
+        "title": "24 / 环境中阅读",
+        "image": "ambient-calendar.jpg",
+        "alt": "第三方日历设备环境图",
+        "principle": "先考虑摆放场景与观看距离。",
+        "application": "一米读屏与近距操作分开测试。",
+        "boundary": "宣传场景不证明用户实际摆位。",
+        "source": "用户提供的第三方参考图；作者及公开使用授权待核对"
       }
     ]
   },
@@ -761,5 +906,94 @@
       "line": "浅底、清晰的字与局部弥散色块，为证据和方案留出阅读节奏。",
       "note": "参考图的医疗语境、数字与界面内容不进入本案；页面渐变仅是独立研究的编排语言。"
     }
+  },
+  "currentState": {
+    "intro": "这是基于设备、App 实拍和有限真机试用的产品现状。优点描述可见能力；不足是设计评估，尚未等同于用户痛点。",
+    "items": [
+      {
+        "name": "Whale Frame",
+        "image": "frame-display.jpg",
+        "strength": "照片在播放态成为主要内容；照片库、导入与快捷控制均有可见入口。",
+        "friction": "实拍中中央控制面板覆盖照片主体；管理与欣赏的切换值得重新梳理。",
+        "missing": "需补齐端到端上传记录、弱网恢复、观看距离与不同光线下的可读性测试。"
+      },
+      {
+        "name": "Whale Framely Calendar",
+      "image": "calendar-members.jpg",
+        "strength": "Dashboard、日历、任务、奖励和清单等多个生活模块已经可见；任务按成员分栏。",
+        "friction": "公共屏同时出现多种卡片与状态，远距离阅读层级需要验证；两款设备与 App 的视觉规则呈现明显差异。",
+        "missing": "需补齐真实家庭的一日任务、角色权限、事件筛选、完成与奖励闭环，以及网络异常恢复。"
+      }
+    ],
+    "note": "拍屏反光与溢光会影响照片中的亮度、颜色与细字判断；动效一致性只能通过录屏和真机观察验证。"
+  },
+  "evidenceGaps": [
+    {
+      "no": "01",
+      "title": "真实任务链",
+      "detail": "记录「App 选照片 → 设备收到 → 家人找到」和「家长分配 → 孩子完成 → 奖励确认」的完整路径、时间与失败点。",
+      "image": "photo-mobile.jpg",
+      "reference": "参考图仅提示跨端表达方式，不是 Whale 界面。"
+    },
+    {
+      "no": "02",
+      "title": "环境与距离",
+      "detail": "在客厅一米、触屏近距、暗光和日光环境分别测试识别；区分屏幕表现与手机拍摄伪影。",
+      "image": "ambient-calendar.jpg",
+      "reference": "第三方环境图用于讨论摆位，不证明 Whale 的实际可读性。"
+    },
+    {
+      "no": "03",
+      "title": "设计与技术底账",
+      "detail": "索取 Whale 品牌规范、原始界面稿、动效录屏、网络状态定义、权限模型与工程约束，再估算实施成本。",
+      "image": "gradient-screen.jpg",
+      "reference": "第三方视觉参考只说明层级和氛围方向。"
+    }
+  ],
+  "comparison": {
+    "intro": "按家庭任务对照，不把不同屏幕技术和尺寸简单排名。Whale 栏仅来自本研究实拍；其他产品以官方公开资料为依据，访问日期 2026-12-06。",
+    "items": [
+      {
+        "product": "Whale Frame",
+        "type": "现有研究对象 / 大屏数字相框",
+        "mechanism": "实拍可见照片播放、照片库与导入；App 与设备两端均有照片界面。",
+        "lesson": "验证上传状态链与欣赏态遮挡；尺寸、屏幕技术和离线能力待官方参数确认。",
+        "source": "本研究设备与 App 实拍",
+        "url": ""
+      },
+      {
+        "product": "Aura Carver",
+        "type": "同类 / 家庭数字相框",
+        "mechanism": "官方资料列出 10.1 英寸屏、多人贡献照片及 App、邮件等分享路径。",
+        "lesson": "比较「谁能发、发给谁、收到后怎样被发现」的协作清晰度。",
+        "source": "Aura 官方产品比较",
+        "url": "https://help.auraframes.com/hc/en-us/articles/360049410694-Aura-Frame-Comparison-Guide-Which-Aura-Frame-Should-I-Choose"
+      },
+      {
+        "product": "Skylight Frame",
+        "type": "同类 / 家庭数字相框",
+        "mechanism": "官方资料列出 10 英寸触控屏、邮件与 App 分享，以及已加载照片的离线浏览。",
+        "lesson": "把低门槛投稿与离线状态说明作为测试参照，先核实 Whale 当前能力。",
+        "source": "Skylight 官方产品页",
+        "url": "https://myskylight.com/products/the-skylight-frame"
+      },
+      {
+        "product": "Insta360 Toast",
+        "type": "邻近形态 / 3.7 英寸彩色墨水屏",
+        "mechanism": "官方资料称其为 3.7 英寸六色 E Ink 小相框，支持桌放、磁吸及悬挂，并可通过 App 发送照片。",
+        "lesson": "小尺寸强调单张记忆、低干扰与摆放灵活；可启发「公共大屏」之外的瞬间，但不等于 Whale 应改用墨水屏。",
+        "source": "Insta360 官方发布与商店",
+        "url": "https://news.insta360.com/toast/"
+      },
+      {
+        "product": "Hearth Display",
+        "type": "邻近任务 / 家庭协作屏",
+        "mechanism": "官方资料围绕家庭日历、日常流程、任务与奖励组织信息。",
+        "lesson": "对照负责人、下一步和任务完成反馈在共享屏上的优先顺序。",
+        "source": "Hearth 官方功能页",
+        "url": "https://hearthdisplay.com/pages/features"
+      }
+    ],
+    "conclusion": "比较后的产品判断：先解决大屏在家庭空间中的「一眼知道下一步」与相框「照片不被操作打断」；小相框提醒我们，屏幕尺寸变化会改变记忆的呈现节奏。"
   }
 }
