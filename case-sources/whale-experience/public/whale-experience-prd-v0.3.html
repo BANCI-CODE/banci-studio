@@ -19,11 +19,11 @@
 .prd-section h3:first-of-type{margin-top:35px}.prd-section p,.prd-section li{font-size:14px;line-height:1.85;max-width:860px}.prd-section p{margin:18px 0}.prd-section strong{font-weight:700}.prd-section>p:first-of-type{font-size:17px;line-height:1.7}
 .prd-section ul{display:grid;grid-template-columns:1fr;gap:8px;list-style:none;padding:0;margin:24px 0 36px}.prd-section li{background:#fff;padding:14px 19px;border-left:2px solid #eed6de;margin:0}.prd-section li strong{color:#a40038}
 .prd-section table{border-collapse:collapse;width:100%;margin:25px 0 42px;font-size:12px;line-height:1.7;background:#fff}.prd-section th,.prd-section td{padding:16px 17px;text-align:left;vertical-align:top;border-bottom:1px solid #e2dfdc}.prd-section th{background:#f0e8ea;font-size:11px;color:#993148;letter-spacing:.04em}.prd-section td:first-child{font-weight:650;min-width:125px}.prd-section tr:last-child td{border-bottom:0}
-.prd-section p:has(>img){margin:38px 0 0;background:#ebe9e6;padding:14px}.prd-section img{width:100%;max-height:390px;object-fit:contain;display:block}.prd-section p:has(>img)+p{font-size:11px;color:#6b6967;margin:7px 0 30px;font-style:normal}
+.prd-section p:has(>img){margin:38px 0 0;background:#ebe9e6;padding:14px}.prd-section img{width:100%;max-height:390px;object-fit:contain;display:block}.prd-section p:has(>img[src^="images/whale/"]){padding:0}.prd-section img[src^="images/whale/"]{height:390px;object-fit:cover}.prd-section p:has(>img)+p{font-size:11px;color:#6b6967;margin:7px 0 30px;font-style:normal}
 .prd-section a{color:#a40038}.footer{padding:40px clamp(24px,4vw,72px);display:flex;justify-content:space-between;gap:25px;flex-wrap:wrap;font-size:11px;color:#777;background:#faf9f7}
 .prd-section:last-child{margin:0 -36px 70px;padding:65px 36px 75px;border-bottom:0;background:radial-gradient(circle at 82% 30%,#f7dce5,transparent 36%),#faf9f7}.prd-section:last-child h2{font-size:clamp(18px,2vw,24px);color:#a40038;letter-spacing:0;margin-bottom:28px}.prd-section:last-child h3{font-size:clamp(36px,4.5vw,60px);border-top:0;padding-top:0;margin:0 0 28px;max-width:800px}.prd-section:last-child>p:first-of-type{font-size:18px;max-width:780px}.prd-section:last-child ol{padding:0;margin:36px 0;list-style:none;counter-reset:closing}.prd-section:last-child li{counter-increment:closing;background:transparent;border-left:0;border-top:1px solid #d8d4d0;padding:19px 0;font-size:14px;max-width:none}.prd-section:last-child li:before{content:'0' counter(closing);font:24px Georgia,serif;color:#c70043;display:inline-block;width:52px}.prd-section:last-child>p:last-child{border-top:2px solid #ff0055;padding-top:20px;font-size:16px;max-width:none}
 @media(max-width:900px){.cover-inner{grid-template-columns:1fr}.cover p:last-child{max-width:630px}.toc{gap:6px 16px}.prd-section{padding:55px 0}.prd-section:first-child{padding-top:45px}}
-@media(max-width:600px){.cover{padding:60px 22px}.layout{padding:0 22px}.topbar{padding:0 22px}.topbar strong{font-size:9px}.prd-section ul{grid-template-columns:1fr}.prd-section table{display:block;overflow-x:auto}.prd-section th,.prd-section td{min-width:145px}.prd-section h3{margin-top:55px}.prd-section img{max-height:290px}.prd-section:last-child{margin:0 -22px 35px;padding:50px 22px}.prd-section:last-child li:before{width:42px}}
+@media(max-width:600px){.cover{padding:60px 22px}.layout{padding:0 22px}.topbar{padding:0 22px}.topbar strong{font-size:9px}.prd-section ul{grid-template-columns:1fr}.prd-section table{display:block;overflow-x:auto}.prd-section th,.prd-section td{min-width:145px}.prd-section h3{margin-top:55px}.prd-section img{max-height:290px}.prd-section img[src^="images/whale/"]{height:250px}.prd-section:last-child{margin:0 -22px 35px;padding:50px 22px}.prd-section:last-child li:before{width:42px}}
 @media(prefers-reduced-motion:reduce){:root{scroll-behavior:auto}}
 </style>
 </head>
@@ -130,43 +130,45 @@
 <em>参考图 B · 用户提供的第三方素材：留白和单一焦点可为下一步行动提供阅读秩序。作者及公开展示授权待核对。</em></p>
 </section>
 <section id='chapter-04' class='prd-section'><h2 id="section">03 / 用户、任务与产品边界</h2>
+<p>按任务和参与程度划分，而非用年龄、收入推导画像。一位家人可以同时是购买者、照片贡献者和日程维护者。下表是<strong>招募与方案推演用的研究假设</strong>，没有访谈样本或人群占比支撑。</p>
 <table>
 <thead>
 <tr>
-<th>角色</th>
-<th>主要任务（待验证）</th>
-<th>使用端与距离</th>
-<th>决策风险</th>
+<th>工作角色</th>
+<th>关键任务与触点</th>
+<th>需要解决的判断</th>
+<th>首轮验证任务</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td>照片发送者</td>
-<td>选图、确定目标设备、确认到达</td>
-<td>手机近距</td>
-<td>把“已提交”误认为“已展示”</td>
+<td>家庭组织者</td>
+<td>在 App 创建、修改安排；在公共屏核对</td>
+<td>事件何时发生、谁负责、修改是否生效</td>
+<td>新增一项有负责人的安排，让另一位成员在设备上找到它</td>
 </tr>
 <tr>
-<td>相框观看者</td>
-<td>发现新照片、欣赏、轻量互动</td>
-<td>设备旁或客厅中距</td>
-<td>控件遮挡内容；操作入口不可发现</td>
+<td>照片贡献者</td>
+<td>手机选图、确认目标设备；相框上找新照片</td>
+<td>“已提交”“设备已接收”“可查看”是否被误读</td>
+<td>发送一张照片并复述每一步状态，让观看者寻找新照片</td>
 </tr>
 <tr>
-<td>日程维护者</td>
-<td>创建安排、指定成员、处理冲突</td>
-<td>手机近距与设备触屏</td>
-<td>权限、时间与负责人不一致</td>
+<td>日常查看者</td>
+<td>在客厅短暂停留，查看今日或欣赏照片</td>
+<td>一米处能否读懂下一项；照片主体是否被控制遮挡</td>
+<td>走过设备后说出下一项安排、负责人及照片操作入口</td>
 </tr>
 <tr>
-<td>家庭成员</td>
-<td>迅速知道下一件事，完成自己的任务</td>
-<td>公共屏约一米与近距</td>
-<td>把筛选后的局部内容误当成全家内容</td>
+<td>任务参与者</td>
+<td>查看本人任务、反馈完成；由分配者核对</td>
+<td>本人任务、完成确认与奖励阶段是否清楚</td>
+<td>接收者与分配者分别解释同一任务的当前状态</td>
 </tr>
 </tbody>
 </table>
-<p>这些是研究组织角色，不是已有用户画像。需补充真实家庭中的成员分工、设备摆位、是否由儿童独立操作及使用频率。</p>
+<p><strong>购买与使用的边界</strong>：购买和摆放设备的人未必是每天操作的人。购买动机、设备位置、成员权限和谁承担维护负担，要单独访谈；不默认“家长=管理员”“孩子=任务执行者”。</p>
+<p><strong>首轮样本切法</strong>：相框覆盖贡献者与观看者，日历覆盖组织者与快速查看者；任务参与者与分配者成对测试。记录新手/已有用户、家庭角色、摆放位置、亮暗环境和网络状态。儿童、长辈及访客的权限和可读性需专门观察，样本量与比例在研究计划中确定。</p>
 <p><strong>体验原则</strong>：公共屏先回答“现在需要知道什么”，手机负责较长的创建与修订；状态文案只承诺系统能确认的事实；照片播放时内容优先，管理任务时控制优先；私人信息默认不在公共屏展开。</p>
 <p><strong>本轮范围</strong>：四个端到端切片、共用状态词汇和核心组件盘点。餐食、清单重构、外部日历接入、自动内容同步与新硬件形态不进入本轮开发承诺。</p>
 </section>
