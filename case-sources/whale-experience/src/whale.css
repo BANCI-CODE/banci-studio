@@ -143,6 +143,8 @@
 .wh-audience-head > span { font: 36px Georgia,serif; color: var(--wh-coral); line-height: 1; }
 .wh-audience-head small,.wh-audience-detail small { display: block; font-size: 10px; letter-spacing: .12em; color: var(--wh-coral); }
 .wh-audience-head h3 { font-size: clamp(23px,2.3vw,32px); font-weight: 500; margin-top: 7px; }
+.wh-audience-requirements { display: inline-block; margin-top: 13px; font-size: 11px; line-height: 1.5; color: var(--wh-brand); text-decoration: underline; text-decoration-color: currentColor; text-underline-offset: 4px; }
+.wh-audience-requirements:hover { color: var(--wh-ink); }
 .wh-audience-detail { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 18px 30px; }
 .wh-audience-detail p { font-size: 13px; line-height: 1.75; margin-top: 6px!important; }
 .wh-audience-notes { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 16px; margin-top: 22px; }
