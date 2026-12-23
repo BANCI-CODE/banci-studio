@@ -1,4 +1,4 @@
-import { useEffect, useRef, useState } from 'react';
+import { useEffect, useRef, useState, type FormEvent } from 'react';
 import content from './whale-content.json';
 import './whale.css';
 
@@ -8,6 +8,46 @@ const isPhoneImage = (name: string) => phoneImages.has(name);
 const imageUrl = (name: string) => `${import.meta.env.BASE_URL}images/whale/${name}`;
 const referenceUrl = (name: string) => `${import.meta.env.BASE_URL}images/references/${name}`;
 const brandAssetUrl = (name: string) => `${import.meta.env.BASE_URL}images/brand/${name}`;
+const accessKey = 'banci-whale-preview-access';
+const accessDigest = '5001c32e04a49c04351c83cd74d68f804582362183b6217aa90b341313c92f73';
+const accessDuration = 8 * 60 * 60 * 1000;
+
+function hasPreviewAccess() {
+  try {
+    const saved = JSON.parse(localStorage.getItem(accessKey) || '{}');
+    return saved.digest === accessDigest && Number(saved.expires) > Date.now();
+  } catch { return false; }
+}
+
+export default function WhaleExperience() {
+  const [unlocked, setUnlocked] = useState(hasPreviewAccess);
+  const [password, setPassword] = useState('');
+  const [error, setError] = useState('');
+  const [checking, setChecking] = useState(false);
+  const inputRef = useRef<HTMLInputElement>(null);
+  useEffect(() => { if (!unlocked) inputRef.current?.focus(); }, [unlocked]);
+  useEffect(() => { if (!unlocked) document.title = 'Whale Framely — 输入访问密码'; }, [unlocked]);
+
+  const submit = async (event: FormEvent<HTMLFormElement>) => {
+    event.preventDefault();
+    if (checking) return;
+    setChecking(true);
+    const bytes = new TextEncoder().encode(password.trim());
+    const hash = await crypto.subtle.digest('SHA-256', bytes);
+    const digest = Array.from(new Uint8Array(hash), byte => byte.toString(16).padStart(2, '0')).join('');
+    setChecking(false);
+    if (digest !== accessDigest) { setError('密码不正确，请重新输入。'); setPassword(''); inputRef.current?.focus(); return; }
+    localStorage.setItem(accessKey, JSON.stringify({ digest, expires: Date.now() + accessDuration }));
+    if (new URLSearchParams(location.search).get('return') === 'prd') {
+      location.replace(`${import.meta.env.BASE_URL}whale-experience-prd-v0.3.html`);
+      return;
+    }
+    setUnlocked(true);
+  };
+
+  if (unlocked) return <WhaleExperienceContent/>;
+  return <main className="wh-access"><div className="wh-access-panel"><span className="wh-access-eyebrow">BANCI / INDEPENDENT PRODUCT STUDY</span><span className="wh-access-mark" aria-hidden="true">W<span>.</span></span><h1>Whale Framely<br/><em>Experience Review</em></h1><p>这份独立产品体验研究需要访问密码。请输入密码后继续阅读。</p><form onSubmit={submit}><label htmlFor="wh-access-password">访问密码</label><div className="wh-access-entry"><input ref={inputRef} id="wh-access-password" type="password" inputMode="numeric" autoComplete="off" value={password} onChange={event => { setPassword(event.target.value); setError(''); }} aria-invalid={!!error} aria-describedby={error ? 'wh-access-error' : undefined} required/><button type="submit" disabled={checking}>{checking ? '验证中…' : '进入案例 ↗'}</button></div>{error && <p id="wh-access-error" className="wh-access-error" role="alert">{error}</p>}</form><small>Independent Product Experience Study · 非 Whale 官方作品</small></div></main>;
+}
 
 function SectionTitle({ index, en, cn, intro }: { index: string; en: string; cn: string; intro?: string }) {
   return <div className="wh-section-title"><span className="wh-index">{index} / {String(content.chapters.length).padStart(2, '0')}</span><div><p className="wh-eyebrow">{en}</p><h2>{cn}</h2>{intro && <p className="wh-intro">{intro}</p>}</div></div>;
@@ -115,7 +155,7 @@ function ConnectionDemo() {
   return <div className="wh-connection-demo" aria-label="连接状态交互概念"><div className="wh-connection-head"><small>CONNECTION / CONCEPT</small><span className={`wh-status-dot ${status}`}>{labels[status]}</span></div><div className="wh-connection-body"><span className="wh-connection-symbol" aria-hidden="true">◌</span><h4 aria-live="polite">{labels[status]}</h4><p>{status === 'failed' ? '设备暂时无法连接网络。请检查 Wi-Fi 后重试；照片上传可能尚未完成。' : status === 'connecting' ? '正在检查网络并恢复连接，请稍候。' : status === 'offline' ? '仍可查看设备中已有照片与已保存的家庭安排。新增内容将在恢复连接后继续处理。' : '网络连接已恢复。请确认待上传内容的完成状态。'}</p><div className="wh-connection-actions">{status !== 'online' && <button className="wh-button-primary" onClick={retry} disabled={status === 'connecting'}>{status === 'connecting' ? '连接中…' : '重新尝试'}</button>}{status !== 'offline' && <button className="wh-button-quiet" onClick={() => { window.clearTimeout(timeout.current); setStatus('offline'); }}>查看离线可用内容</button>}{status === 'online' && <button className="wh-button-quiet" onClick={() => setStatus('failed')}>重放失败状态</button>}</div></div><div className="wh-offline-list"><span>离线可用示例</span><span>已保存的安排 · 设备中已有照片</span></div></div>;
 }
 
-export default function WhaleExperience() {
+function WhaleExperienceContent() {
   const [active, setActive] = useState('overview');
   const [menuOpen, setMenuOpen] = useState(false);
   const [lightbox, setLightbox] = useState<Shot | null>(null);
